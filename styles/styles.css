@@ -16,8 +16,7 @@
 
 body {
     font-family: "Montserrat", sans-serif;
-    background-color: #FCF9F7;
-
+    background-color: #FFFFFF;
     display: grid;
     grid-template-columns: 1fr;
     grid-template-areas:
@@ -307,7 +306,7 @@ header {
 
 /* Al pasar el mouse */
 .nav-ul li a:hover {
-    color: #FCF9F7;
+    color: #FFFFFF;
 }
 
 /* Al seleccionar con el teclado */
@@ -519,7 +518,7 @@ section {
 
 .productos .card {
     border: 1px solid #9063A6;
-    background-color: #FCF9F7;
+    background-color: #FFFFFF;
 
     transition: background-color 0.3s ease;
 }
@@ -584,7 +583,7 @@ figure img {
 footer {
     grid-area: footer;
 
-    background-color: #BCA0CC;
+    background-color: #B39AE6;
     padding: 20px;
 
     display: flex;
@@ -596,7 +595,7 @@ footer {
 
 /* Color de los textos del footer */
 .p-footer {
-    color: #2c2525;
+    color: #333333;
 }
 
 
@@ -724,7 +723,7 @@ footer {
 
 /* Campo seleccionado */
 .contacto-formulario input:focus {
-    background-color: #F8F2FA;
+    background-color: #F3EAF7;
     outline: 2px solid #9063A6;
     outline-offset: 2px;
 }
@@ -734,7 +733,7 @@ footer {
 
 .contacto-formulario button {
     padding: 10px;
-    background-color: #BCA0CC;
+    background-color: #B39AE6;
     color: #333333;
     border: 1px solid #9063A6;
 
