@@ -345,19 +345,21 @@ section {
     grid-template-areas:
         "banner"
         "beneficios"
-        "local";
+        "categorias";
 
     gap: 0px;
     padding: 0;
 }
 
+.inicio-grid section {
+    margin-bottom: 0;
+}
 
 /* ===== CARRUSEL PRINCIPAL ===== */
 
 /* Sección del banner */
 .banner-principal {
     grid-area: banner;
-    margin-bottom: 0px;
     width: 100%;
 
 }
@@ -453,45 +455,52 @@ section {
 }
 
 
-/* ===== SECCIÓN DE NUESTRO LOCAL ===== */
+/* ===== CATEGORÍAS DE PRODUCTOS ===== */
 
-.local {
-    grid-area: local;
-
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-
-    padding: 20px;
-}
-
-/* Contenedor de imagen y texto */
-.local-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 30px;
-    align-items: center;
-}
-
-/* Información del local */
-.local-texto {
-    display: flex;
-    flex-direction: column;
-    gap: 20px;
-    text-align: left;
-}
-
-.local h2 {
+.categorias {
+    grid-area: categorias;
+    padding: 40px 20px;
+    background-color: #FFFFFF;
     text-align: center;
 }
 
-/* Imagen del local */
-.local figure img {
-    width: 100%;
-    max-width: 100%;
-    height: auto;
+.categorias h2 {
+    font-size: 24px;
+    font-weight: 600;
+    color: #333333;
+    margin-bottom: 30px;
 }
 
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.categoria {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-decoration: none;
+    color: #333333;
+}
+
+.categoria img {
+    width: 100%;
+    max-width: 220px;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.categoria h3 {
+    font-size: 16px;
+    font-weight: 500;
+    margin: 0;
+}
 
 /* ===== PÁGINA DE PRODUCTOS ===== */
 
@@ -760,6 +769,7 @@ footer {
 }
 
 
+
 /* ===== MEDIA QUERY: ESCRITORIO ===== */
 
 @media (min-width: 1024px) {
@@ -792,9 +802,6 @@ footer {
         gap: 30px;
     }
 
-    .logo {
-        width: 180px;
-    }
 
     .buscador {
         justify-self: start;
@@ -857,11 +864,23 @@ footer {
         flex: 1;
     }
 
-}
+    /* Categorías en escritorio */
 
+    .categorias {
+        padding: 50px 40px;
+    }
 
-/* ===== OTROS AJUSTES ===== */
+    .categorias h2 {
+        font-size: 28px;
+    }
 
-.local-texto h3 {
-    text-align: center;
+    .categorias-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: 35px;
+    }
+
+    .categoria h3 {
+        font-size: 18px;
+    }
+
 }
