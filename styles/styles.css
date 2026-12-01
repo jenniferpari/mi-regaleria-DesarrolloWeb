@@ -16,7 +16,7 @@
 
 body {
     font-family: "Montserrat", sans-serif;
-    background-color: #F5E9EC;
+    background-color: #FCF9F7;
 
     display: grid;
     grid-template-columns: 1fr;
@@ -31,7 +31,7 @@ body {
 
 /* Título principal */
 h1 {
-    color: #8E5A68;
+    color: #9063A6;
     font-size: 2rem;
     font-weight: 700;
     text-align: center;
@@ -39,7 +39,7 @@ h1 {
 
 /* Títulos secundarios */
 h2 {
-    color: #8E5A68;
+    color: #9063A6;
     font-size: 1.5rem;
     font-weight: 600;
     margin-bottom: 30px;
@@ -47,7 +47,7 @@ h2 {
 
 /* Títulos de los productos */
 h3 {
-    color: #8E5A68;
+    color: #9063A6;
     font-size: 1rem;
     font-weight: 600;
 }
@@ -58,79 +58,230 @@ p {
 }
 
 
-/* ===== HEADER Y NAVEGACIÓN ===== */
+/* ===== HEADER ===== */
 
 header {
     grid-area: header;
+    background-color: #FFFFFF;
 }
 
-/* Tamaño del logo en celulares */
+
+/* ===== BARRA INFORMATIVA SUPERIOR ===== */
+
+.barra-superior {
+    background-color: #B39AE6;
+    padding: 10px 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 0.85rem;
+}
+
+
+/* Redes sociales */
+
+.redes-sociales {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.redes-sociales a {
+    color: #191919;
+    text-decoration: none;
+    font-size: 1rem;
+}
+
+.redes-sociales a:hover {
+    color: #FFFFFF;
+}
+
+
+/* Información superior */
+
+.info-superior {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+
+    color: #191919;
+}
+
+.info-superior span {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* En celulares mostramos un solo mensaje */
+
+.info-superior span:nth-child(2),
+.info-superior span:nth-child(3) {
+    display: none;
+}
+
+
+/* ===== ENCABEZADO PRINCIPAL ===== */
+
+.encabezado-principal {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    grid-template-areas:
+        "marca"
+        "buscador"
+        "accesos";
+
+    align-items: center;
+    justify-items: center;
+    gap: 20px;
+
+    padding: 20px;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+
+/* ===== LOGO ===== */
+
+.marca {
+    grid-area: marca;
+    text-align: center;
+}
+
 .logo {
     width: 180px;
+    max-width: 100%;
     height: auto;
+}
+
+
+/* ===== BUSCADOR ===== */
+
+.buscador {
+    grid-area: buscador;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    max-width: 300px;
+
+    border: 1px solid #CCCCCC;
+    border-radius: 8px;
+    padding: 8px 12px;
+
+    background-color: #FFFFFF;
+}
+
+.buscador input {
+    width: 100%;
+    min-width: 0;
+    border: none;
+    background-color: transparent;
+    font-size: 0.85rem;
+}
+
+.buscador button {
+    border: none;
+    background-color: transparent;
+    color: #191919;
+    font-size: 1.2rem;
+    cursor: pointer;
+}
+
+.buscador input:focus {
+    outline: 2px solid #9063A6;
+}
+
+
+/* ===== ACCESOS RÁPIDOS ===== */
+
+.accesos-rapidos {
+    grid-area: accesos;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.accesos-rapidos a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+
+    color: #191919;
+    text-decoration: none;
+    font-size: 0.75rem;
+}
+
+.accesos-rapidos i {
+    font-size: 1.5rem;
+}
+
+.accesos-rapidos a:hover {
+    color: #9063A6;
 }
 
 
 /* ===== NAVBAR BOOTSTRAP ===== */
 
-/* Color de fondo personalizado */
 .bg-nav-mio {
-    background-color: #F5E9EC;
+    background-color: #FFFFFF;
+    border-top: 1px solid #EEEEEE;
+    border-bottom: 1px solid #EEEEEE;
 }
 
-/* Enlaces del menú */
 .navbar .nav-link {
-    color: #8E5A68;
+    color: #191919;
     text-decoration: none;
-    transition: color 0.3s ease;
+    font-size: 0.9rem;
 }
 
-/* Al pasar el mouse */
 .navbar .nav-link:hover {
-    color: #D8A7B1;
+    color: #9063A6;
 }
 
-/* Al seleccionar con el teclado */
 .navbar .nav-link:focus {
-    color: #8E5A68;
-    outline: 2px solid #8E5A68;
-    outline-offset: 4px;
-}
-
-/* Enlace de la página actual */
-.navbar .nav-link.active {
-    color: #8E5A68;
-    font-weight: 600;
-}
-
-/* Al presionar cualquier enlace del navbar */
-.navbar .nav-link:active,
-.navbar .nav-link.active:active {
-    color: #6F4552;
-}
-
-/* Botón hamburguesa */
-.navbar-toggler {
-    border-color: #8E5A68;
-    transition: background-color 0.3s ease;
-}
-
-/* Al pasar el mouse */
-.navbar-toggler:hover {
-    background-color: #F0DDE3;
-}
-
-/* Al seleccionar con el teclado */
-.navbar-toggler:focus-visible {
-    outline: 2px solid #8E5A68;
+    outline: 2px solid #9063A6;
     outline-offset: 3px;
 }
 
-/* Al presionar */
-.navbar-toggler:active {
-    background-color: #D8A7B1;
+.navbar .nav-link.active {
+    color: #9063A6;
+    font-weight: 600;
+    border-bottom: 2px solid #9063A6;
 }
 
+.navbar .nav-link:active {
+    color: #69447E;
+}
+
+
+/* Botón hamburguesa */
+
+.navbar-toggler {
+    border-color: #B39AE6;
+}
+
+.navbar-toggler:hover {
+    background-color: #F3EAF7;
+}
+
+.navbar-toggler:focus-visible {
+    outline: 2px solid #9063A6;
+}
+
+.navbar-toggler:active {
+    background-color: #B39AE6;
+}
 
 /* ===== ENLACES DEL FOOTER ===== */
 
@@ -149,19 +300,19 @@ header {
 
 /* Estilos de los enlaces */
 .nav-ul li a {
-    color: #8E5A68;
+    color: #9063A6;
     text-decoration: none;
     transition: color 0.3s ease;
 }
 
 /* Al pasar el mouse */
 .nav-ul li a:hover {
-    color: #F5E9EC;
+    color: #FCF9F7;
 }
 
 /* Al seleccionar con el teclado */
 .nav-ul li a:focus {
-    outline: 2px solid #8E5A68;
+    outline: 2px solid #9063A6;
     outline-offset: 4px;
 }
 
@@ -207,6 +358,8 @@ section {
 .banner-principal {
     grid-area: banner;
     margin-bottom: 30px;
+    width: 100%;
+
 }
 
 /* Contenedor del carrusel */
@@ -221,6 +374,13 @@ section {
     height: auto;
 }
 
+.carousel-indicators [data-bs-target] {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: #FFFFFF;
+}
+
 /* Tamaño de los botones anterior y siguiente */
 #carouselPrincipal .carousel-control-prev,
 #carouselPrincipal .carousel-control-next {
@@ -231,7 +391,7 @@ section {
 /* Estilo de las flechas */
 #carouselPrincipal .carousel-control-prev-icon,
 #carouselPrincipal .carousel-control-next-icon {
-    background-color: #8E5A68;
+    background-color: #9063A6;
     border-radius: 5px;
 }
 
@@ -244,7 +404,7 @@ section {
 /* Al seleccionar con el teclado */
 #carouselPrincipal .carousel-control-prev:focus-visible,
 #carouselPrincipal .carousel-control-next:focus-visible {
-    outline: 2px solid #8E5A68;
+    outline: 2px solid #9063A6;
     outline-offset: 2px;
 }
 
@@ -252,6 +412,7 @@ section {
 #carouselPrincipal .carousel-control-prev:active,
 #carouselPrincipal .carousel-control-next:active {
     opacity: 0.5;
+
 }
 
 
@@ -276,8 +437,8 @@ section {
 
 /* Cards de Bootstrap personalizadas */
 .beneficios-grid .card {
-    border: 1px solid #8E5A68;
-    background-color: #F0DDE3;
+    border: 1px solid #9063A6;
+    background-color: #F3EAF7;
 
     transition: background-color 0.3s ease;
 }
@@ -289,7 +450,7 @@ section {
 
 /* Títulos de las cards */
 .beneficios-grid .card-title {
-    color: #8E5A68;
+    color: #9063A6;
 }
 
 /* Texto de las cards */
@@ -354,15 +515,15 @@ section {
 /* ===== CARDS DE PRODUCTOS ===== */
 
 .productos .card {
-    border: 1px solid #8E5A68;
-    background-color: #F5E9EC;
+    border: 1px solid #9063A6;
+    background-color: #FCF9F7;
 
     transition: background-color 0.3s ease;
 }
 
 /* Fondo alternado en las tarjetas pares */
 .productos .card:nth-child(even) {
-    background-color: #F0DDE3;
+    background-color: #F3EAF7;
 }
 
 /* Efecto al pasar el mouse */
@@ -398,7 +559,7 @@ section {
 
 /* Títulos de las cards */
 .productos .card-title {
-    color: #8E5A68;
+    color: #9063A6;
 }
 
 /* Textos de las cards */
@@ -420,7 +581,7 @@ figure img {
 footer {
     grid-area: footer;
 
-    background-color: #D8A7B1;
+    background-color: #BCA0CC;
     padding: 20px;
 
     display: flex;
@@ -475,7 +636,7 @@ footer {
 }
 
 .faq-grid article {
-    border: 1px solid #8E5A68;
+    border: 1px solid #9063A6;
     padding: 30px;
 
     display: flex;
@@ -530,7 +691,7 @@ footer {
 .contacto-formulario,
 .contacto-atencion {
     padding: 20px;
-    border: 1px solid #8E5A68;
+    border: 1px solid #9063A6;
 }
 
 /* Títulos */
@@ -552,7 +713,7 @@ footer {
 .contacto-formulario input {
     width: 100%;
     padding: 10px;
-    border: 1px solid #8E5A68;
+    border: 1px solid #9063A6;
 
     background-color: #FFFFFF;
     transition: background-color 0.3s ease;
@@ -560,8 +721,8 @@ footer {
 
 /* Campo seleccionado */
 .contacto-formulario input:focus {
-    background-color: #FFF3F6;
-    outline: 2px solid #8E5A68;
+    background-color: #F8F2FA;
+    outline: 2px solid #9063A6;
     outline-offset: 2px;
 }
 
@@ -570,9 +731,9 @@ footer {
 
 .contacto-formulario button {
     padding: 10px;
-    background-color: #D8A7B1;
+    background-color: #BCA0CC;
     color: #333333;
-    border: 1px solid #8E5A68;
+    border: 1px solid #9063A6;
 
     cursor: pointer;
     transition: background-color 0.3s ease, color 0.3s ease;
@@ -580,19 +741,19 @@ footer {
 
 /* Al pasar el mouse */
 .contacto-formulario button:hover {
-    background-color: #8E5A68;
+    background-color: #9063A6;
     color: #FFFFFF;
 }
 
 /* Al seleccionar con el teclado */
 .contacto-formulario button:focus {
-    outline: 2px solid #8E5A68;
+    outline: 2px solid #9063A6;
     outline-offset: 4px;
 }
 
 /* Al presionar el botón */
 .contacto-formulario button:active {
-    background-color: #6F4552;
+    background-color: #69447E;
 }
 
 
@@ -609,9 +770,49 @@ footer {
 
 @media (min-width: 1024px) {
 
-    /* Logo más grande en escritorio */
+    /* ===== HEADER EN ESCRITORIO ===== */
+
+    .barra-superior {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: 12px 40px;
+    }
+
+    .info-superior {
+        flex: 1;
+        justify-content: space-evenly;
+    }
+
+    .info-superior span:nth-child(2),
+    .info-superior span:nth-child(3) {
+        display: flex;
+    }
+
+    .encabezado-principal {
+        grid-template-columns: 1fr 1fr 1fr;
+
+        grid-template-areas:
+            "buscador marca accesos";
+
+        padding: 5px 40px;
+        gap: 30px;
+    }
+
     .logo {
-        width: 280px;
+        width: 180px;
+    }
+
+    .buscador {
+        justify-self: start;
+    }
+
+    .accesos-rapidos {
+        justify-self: end;
+        gap: 25px;
+    }
+
+    .navbar-nav {
+        gap: 35px;
     }
 
     /* Separación de enlaces del footer */
