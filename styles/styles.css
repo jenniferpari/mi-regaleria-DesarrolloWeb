@@ -347,7 +347,7 @@ section {
         "beneficios"
         "local";
 
-    gap: 20px;
+    gap: 0px;
     padding: 0;
 }
 
@@ -357,7 +357,7 @@ section {
 /* Sección del banner */
 .banner-principal {
     grid-area: banner;
-    margin-bottom: 30px;
+    margin-bottom: 0px;
     width: 100%;
 
 }
@@ -415,47 +415,41 @@ section {
 
 }
 
-
-/* ===== SECCIÓN DE BENEFICIOS ===== */
+/* ===== BENEFICIOS DE COMPRA ===== */
 
 .beneficios {
     grid-area: beneficios;
-
     display: flex;
-    flex-direction: column;
-    gap: 30px;
-
-    padding: 20px;
-}
-
-/* Contenedor de las tarjetas */
-.beneficios-grid {
-    display: grid;
-    grid-template-columns: 1fr;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
     gap: 20px;
-}
-
-/* Cards de Bootstrap personalizadas */
-.beneficios-grid .card {
-    border: 1px solid #9063A6;
-    background-color: #F3EAF7;
-
-    transition: background-color 0.3s ease;
-}
-
-/* Efecto al pasar el mouse */
-.beneficios-grid .card:hover {
+    padding: 25px 15px;
     background-color: #FFFFFF;
+    border-bottom: 1px solid #E8E8E8;
 }
 
-/* Títulos de las cards */
-.beneficios-grid .card-title {
-    color: #9063A6;
+.beneficio {
+    flex: 0 0 calc(50% - 10px);
+    min-width: 0;
+    text-align: center;
 }
 
-/* Texto de las cards */
-.beneficios-grid .card-text {
-    color: #333333;
+.beneficio i {
+    font-size: 32px;
+    color: #B39AE6;
+}
+
+.beneficio h3 {
+    font-size: 15px;
+    font-weight: 600;
+    margin: 10px 0 5px;
+}
+
+.beneficio p {
+    font-size: 13px;
+    color: #777777;
+    margin: 0;
 }
 
 
@@ -820,15 +814,6 @@ footer {
         gap: 20px;
     }
 
-    /* Inicio: reorganización de áreas */
-    .inicio-grid {
-        grid-template-columns: 1fr 1fr;
-
-        grid-template-areas:
-            "banner banner"
-            "beneficios local";
-    }
-
     /* Productos: tres columnas */
     .productos {
         grid-template-columns: repeat(3, 1fr);
@@ -860,6 +845,16 @@ footer {
     /* Contacto: dos columnas */
     .contacto-grid {
         grid-template-columns: 1fr 1fr;
+    }
+
+    /* Beneficios en escritorio */
+    .beneficios {
+        gap: 25px;
+        padding: 35px 20px;
+    }
+
+    .beneficio {
+        flex: 1;
     }
 
 }
