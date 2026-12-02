@@ -1,39 +1,49 @@
-# Mi Regalería 
+# Geminis Gifts 
 
 Sitio web desarrollado como proyecto del curso de Desarrollo Web.
 
-## Descripción
+## Descripción del proyecto
 
-Mi Regalería es un sitio web de una regalería ubicada en Río Cuarto, Córdoba. El proyecto presenta diferentes productos, información sobre el emprendimiento, preguntas frecuentes y un formulario de contacto.
+Geminis Gifts es un sitio web de un emprendimiento de regalos originales, que ofrece tazas, medias, pijamas y ropa interior con diseños de diferentes personajes.
+
+El objetivo del proyecto es desarrollar un sitio web responsive, con una navegación sencilla y una identidad visual propia.
 
 ## Tecnologías utilizadas
 
-- HTML5
-- CSS3
-- Bootstrap 5.3.8
-- Git
-- GitHub
+- HTML5.
+- CSS3.
+- Flexbox.
+- CSS Grid.
+- Bootstrap 5.
+- Bootstrap Icons.
+- Google Fonts.
+- Git y GitHub.
 
-## Estructura del proyecto
+## Secciones del sitio
 
-- `index.html`: página principal.
-- `pages/nosotros.html`: información sobre el emprendimiento.
-- `pages/productos.html`: catálogo de productos.
-- `pages/faq.html`: preguntas frecuentes.
-- `pages/contacto.html`: formulario de contacto.
-- `styles/styles.css`: estilos personalizados.
-- `assets/img/`: imágenes del sitio.
+- **Inicio:** presentación de productos, categorías y beneficios de compra.
+- **Productos:** catálogo de productos destacados.
+- **Contacto:** formulario de consultas y atención al cliente.
+- **Preguntas frecuentes:** preguntas y respuestas mediante un acordeón.
+- **Referencias:** historia y características del emprendimiento.
 
 ## Características
 
-- Diseño responsive para dispositivos móviles y computadoras.
-- Barra de navegación adaptable con Bootstrap.
-- Carrusel de imágenes en la página principal.
-- Tarjetas de productos con Bootstrap.
-- Estilos personalizados con CSS Grid y Flexbox.
+- Diseño responsive con enfoque mobile first.
+- Navegación mediante rutas relativas.
+- Uso de etiquetas semánticas.
+- Componentes de Bootstrap personalizados mediante CSS.
+- Identidad visual basada en una paleta de colores lilas y blancos.
+- Control de versiones mediante Git y GitHub.
 
+## Estado del proyecto
 
+Preentrega 6 del curso de Desarrollo Web.
 
-##  Autora
+## Sitio web
 
-Proyecto realizado como parte del curso de Desarrollo Web.
+Publicación mediante GitHub Pages pendiente de activación.
+
+## Autora
+
+Jennifer Pari.
