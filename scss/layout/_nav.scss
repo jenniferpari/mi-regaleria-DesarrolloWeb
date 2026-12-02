@@ -1,0 +1,81 @@
+
+// ========================================
+// NAVBAR - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+
+
+// ===== NAVBAR BOOTSTRAP =====
+
+.bg-nav-mio {
+    background-color: $color-blanco;
+    border-top: 1px solid $color-borde-nav;
+    border-bottom: 1px solid $color-borde-nav;
+}
+
+
+// ===== ENLACES DE NAVEGACIÓN =====
+
+.navbar {
+
+    .nav-link {
+        color: $color-texto-oscuro;
+        text-decoration: none;
+        font-size: 0.9rem;
+        transition: color $transicion;
+
+        // Al pasar el mouse
+        &:hover {
+            color: $color-secundario;
+        }
+
+        // Al recibir el foco
+        &:focus {
+            outline: 2px solid $color-secundario;
+            outline-offset: 3px;
+        }
+
+        // Página actual
+        &.active {
+            color: $color-secundario;
+            font-weight: $peso-semibold;
+            border-bottom: 2px solid $color-secundario;
+        }
+
+        // Al presionar
+        &:active {
+            color: $color-activo;
+        }
+    }
+}
+
+
+// ===== BOTÓN HAMBURGUESA =====
+
+.navbar-toggler {
+    border-color: $color-primario;
+    transition: background-color $transicion;
+
+    &:hover {
+        background-color: $color-fondo-claro;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $color-secundario;
+    }
+
+    &:active {
+        background-color: $color-primario;
+    }
+}
+
+
+// ===== NAVBAR EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .navbar-nav {
+        gap: $espacio-35;
+    }
+}

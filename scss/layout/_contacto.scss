@@ -1,0 +1,126 @@
+
+// ========================================
+// PÁGINA DE CONTACTO - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== CONTENEDOR DE LA PÁGINA =====
+
+.pagina-contacto {
+    @include contenedor-pagina;
+}
+
+
+// ===== INTRODUCCIÓN =====
+
+.contacto-introduccion {
+    text-align: center;
+
+    p {
+        @include texto-introduccion;
+    }
+}
+
+
+// ===== DISTRIBUCIÓN DEL CONTENIDO =====
+
+.contacto-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-30;
+}
+
+
+// ===== CONTENEDORES =====
+
+.contacto-formulario {
+    min-width: 0;
+    padding: $espacio-25;
+    border: 1px solid $color-primario;
+    border-radius: $radio-grande;
+    background-color: $color-blanco;
+}
+
+.contacto-atencion {
+    min-width: 0;
+    padding: $espacio-25;
+}
+
+.contacto-formulario,
+.contacto-atencion {
+    h2 {
+        text-align: center;
+        margin-bottom: $espacio-25;
+    }
+}
+
+
+// ===== ATENCIÓN AL CLIENTE =====
+
+.contacto-atencion {
+
+    figure {
+        margin-bottom: $espacio-25;
+
+        img {
+            @include imagen-adaptable;
+        }
+    }
+
+    figcaption {
+        text-align: center;
+        font-size: 0.85rem;
+        color: $color-texto-secundario;
+        padding: $espacio-12 0;
+    }
+}
+
+
+// ===== INFORMACIÓN DE ATENCIÓN =====
+
+.contacto-informacion {
+
+    h3 {
+        color: $color-secundario;
+        font-size: 1.1rem;
+        margin-bottom: $espacio-20;
+    }
+
+    ul {
+        @include flex-columna;
+        gap: $espacio-15;
+        list-style: none;
+        padding: 0;
+        margin: 0;
+    }
+
+    li {
+        display: flex;
+        align-items: center;
+        gap: $espacio-12;
+        color: $color-texto;
+    }
+
+    i {
+        color: $color-secundario;
+        font-size: 1.3rem;
+    }
+}
+
+
+// ===== CONTACTO EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .contacto-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .contacto-formulario,
+    .contacto-atencion {
+        padding: $espacio-30;
+    }
+}

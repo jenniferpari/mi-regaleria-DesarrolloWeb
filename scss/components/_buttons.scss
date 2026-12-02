@@ -1,0 +1,98 @@
+
+// ========================================
+// BOTONES - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== BOTÓN DE PRODUCTOS =====
+
+.btn-producto {
+    @include boton-base;
+
+    // Al pasar el mouse
+    &:hover {
+        background-color: $color-secundario;
+        color: $color-blanco;
+        border-color: $color-secundario;
+    }
+
+    // Al seleccionar con el teclado
+    &:focus-visible {
+        outline: 2px solid $color-secundario;
+        outline-offset: 3px;
+    }
+
+    // Al presionar
+    &:active {
+        background-color: $color-activo;
+        color: $color-blanco;
+        border-color: $color-activo;
+    }
+}
+
+
+// ===== BOTÓN DE CONTACTO =====
+
+.btn-contacto {
+    @include boton-base;
+    padding: $espacio-10 $espacio-25;
+
+    &:hover {
+        background-color: $color-secundario;
+        color: $color-blanco;
+        border-color: $color-secundario;
+    }
+
+    &:focus-visible {
+        outline: 2px solid $color-secundario;
+        outline-offset: 3px;
+    }
+
+    &:active {
+        background-color: $color-activo;
+        color: $color-blanco;
+        border-color: $color-activo;
+    }
+}
+
+
+// ===== BOTÓN DE ENVÍO DEL FORMULARIO =====
+
+.contacto-formulario {
+    button {
+        @include boton-base;
+
+        padding: $espacio-12;
+        border-radius: $radio-pequeno;
+        cursor: pointer;
+
+        &:hover {
+            background-color: $color-secundario;
+            color: $color-blanco;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $color-secundario;
+            outline-offset: 3px;
+        }
+
+        &:active {
+            background-color: $color-activo;
+            color: $color-blanco;
+        }
+    }
+}
+
+
+// ===== BOTÓN DEL CATÁLOGO EN REFERENCIAS =====
+
+.nosotros-catalogo {
+    .btn-producto {
+        @include flex-center;
+        gap: $espacio-10;
+        padding: $espacio-12 $espacio-25;
+    }
+}

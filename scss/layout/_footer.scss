@@ -1,0 +1,74 @@
+
+// ========================================
+// FOOTER - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== CONTENEDOR DEL FOOTER =====
+
+footer {
+    grid-area: footer;
+
+    background-color: $color-primario;
+    padding: $espacio-20;
+
+    @include flex-columna;
+    gap: $espacio-10;
+    align-items: center;
+    text-align: center;
+}
+
+
+// ===== TEXTOS DEL FOOTER =====
+
+.p-footer {
+    color: $color-texto;
+}
+
+
+// ===== ENLACES DEL FOOTER =====
+
+.nav-ul {
+    @include flex-center;
+    flex-wrap: wrap;
+    gap: $espacio-15;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+
+    li a {
+        color: $color-secundario;
+        text-decoration: none;
+        transition: color $transicion;
+
+        // Al pasar el mouse
+        &:hover {
+            color: $color-blanco;
+        }
+
+        // Al recibir el foco
+        &:focus {
+            outline: 2px solid $color-secundario;
+            outline-offset: 4px;
+        }
+
+        // Al presionar
+        &:active {
+            color: $color-blanco;
+        }
+    }
+}
+
+
+// ===== FOOTER EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .nav-ul {
+        gap: $espacio-20;
+    }
+}

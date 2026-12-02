@@ -1,0 +1,80 @@
+
+// ========================================
+// BENEFICIOS DE COMPRA - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== CONTENEDOR DE BENEFICIOS =====
+
+.beneficios {
+    grid-area: beneficios;
+    padding: $espacio-25 $espacio-15;
+    background-color: $color-blanco;
+    border-bottom: 1px solid $color-borde-suave;
+}
+
+
+// ===== LISTA DE BENEFICIOS =====
+
+.beneficios-lista {
+    @include flex-center;
+    flex-wrap: wrap;
+    gap: $espacio-20;
+
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+
+// ===== BENEFICIO INDIVIDUAL =====
+
+.beneficio {
+    flex: 0 0 calc(50% - $espacio-10);
+    min-width: 0;
+    text-align: center;
+
+    // Icono
+
+    i {
+        font-size: 32px;
+        color: $color-primario;
+    }
+
+    // Título
+
+    h3 {
+        font-size: 15px;
+        font-weight: $peso-semibold;
+        margin: $espacio-10 0 $espacio-5;
+    }
+
+    // Descripción
+
+    p {
+        font-size: 13px;
+        color: $color-texto-suave;
+        margin: 0;
+    }
+}
+
+
+// ===== BENEFICIOS EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .beneficios {
+        padding: $espacio-35 $espacio-20;
+    }
+
+    .beneficios-lista {
+        gap: $espacio-25;
+    }
+
+    .beneficio {
+        flex: 1;
+    }
+}

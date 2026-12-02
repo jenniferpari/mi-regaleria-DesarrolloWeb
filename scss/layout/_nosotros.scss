@@ -1,0 +1,159 @@
+
+// ========================================
+// PÁGINA DE REFERENCIAS - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== CONTENEDOR DE LA PÁGINA =====
+
+.pagina-nosotros {
+    @include contenedor-pagina;
+}
+
+
+// ===== INTRODUCCIÓN =====
+
+.nosotros-introduccion {
+    text-align: center;
+
+    p {
+        @include texto-introduccion;
+    }
+}
+
+
+// ===== NUESTRA HISTORIA =====
+
+.historia {
+    background-color: $color-fondo-claro;
+    padding: $espacio-25;
+    border-radius: $radio-grande;
+
+    figure {
+        margin: 0;
+
+        img {
+            @include imagen-adaptable;
+        }
+    }
+
+    figcaption {
+        text-align: center;
+        color: $color-texto-secundario;
+        font-size: 0.85rem;
+        padding-top: $espacio-12;
+    }
+}
+
+
+// ===== GRID DE LA HISTORIA =====
+
+.historia-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: $espacio-30;
+}
+
+
+// ===== TEXTO DE LA HISTORIA =====
+
+.historia-texto {
+    @include flex-columna;
+    gap: $espacio-15;
+
+    h2 {
+        color: $color-secundario;
+        margin: 0;
+    }
+
+    p {
+        line-height: 1.7;
+        margin: 0;
+    }
+}
+
+
+// ===== VALORES DEL EMPRENDIMIENTO =====
+
+.nosotros-valores {
+    h2 {
+        text-align: center;
+        color: $color-secundario;
+    }
+}
+
+
+// ===== GRID DE VALORES =====
+
+.valores-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-20;
+}
+
+
+// ===== INVITACIÓN AL CATÁLOGO =====
+
+.nosotros-catalogo {
+    @include flex-columna;
+    align-items: center;
+    gap: $espacio-20;
+    text-align: center;
+    padding: $espacio-25;
+    background-color: $color-fondo-claro;
+    border-radius: $radio-grande;
+
+    > i {
+        font-size: 40px;
+        color: $color-secundario;
+    }
+}
+
+
+// ===== TEXTO DEL CATÁLOGO =====
+
+.catalogo-texto {
+    h2 {
+        color: $color-secundario;
+        font-size: 1.3rem;
+        margin-bottom: $espacio-10;
+    }
+
+    p {
+        margin: 0;
+    }
+}
+
+
+// ===== REFERENCIAS EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .historia {
+        padding: $espacio-35;
+    }
+
+    .historia-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: $espacio-40;
+    }
+
+    .valores-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nosotros-catalogo {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: $espacio-30;
+    }
+
+    .catalogo-texto {
+        flex: 1;
+    }
+}

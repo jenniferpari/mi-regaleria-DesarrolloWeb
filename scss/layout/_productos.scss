@@ -1,0 +1,60 @@
+
+// ========================================
+// PÁGINA DE PRODUCTOS - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== CONTENEDOR DE LA PÁGINA =====
+
+.pagina-productos {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: $espacio-30 $espacio-20;
+
+    // Títulos de la página
+
+    h1,
+    h2 {
+        text-align: center;
+    }
+
+    // Texto introductorio
+
+    section > p {
+        text-align: center;
+        @include texto-introduccion;
+    }
+}
+
+
+// ===== GRID DE PRODUCTOS =====
+
+.productos {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: $espacio-25;
+}
+
+
+// ===== PRODUCTOS EN TABLET =====
+
+@media (min-width: $breakpoint-tablet) {
+
+    .productos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+// ===== PRODUCTOS EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .productos {
+        grid-template-columns: repeat(4, 1fr);
+    }
+}

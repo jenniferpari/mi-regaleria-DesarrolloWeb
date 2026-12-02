@@ -1,0 +1,43 @@
+
+// ========================================
+// VALORES DEL EMPRENDIMIENTO - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== TARJETA DE VALOR =====
+
+.valor {
+    @include flex-columna;
+    align-items: center;
+    gap: $espacio-12;
+    text-align: center;
+    padding: $espacio-25;
+    background-color: $color-blanco;
+    border: 1px solid $color-primario;
+    border-radius: $radio-grande;
+
+    // Icono
+
+    i {
+        font-size: 35px;
+        color: $color-secundario;
+    }
+
+    // Título
+
+    h3 {
+        color: $color-secundario;
+        font-size: 1.1rem;
+        margin: 0;
+    }
+
+    // Descripción
+
+    p {
+        font-size: 0.95rem;
+        margin: 0;
+    }
+}
