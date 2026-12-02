@@ -4,117 +4,437 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <!-- BOOTSTRAP -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
     <link rel="stylesheet" href="../styles/styles.css">
-    <title>Preguntas Frecuentes | Mi Regalería</title>
+
+    <title>Geminis Gifts | Preguntas frecuentes</title>
 </head>
 
 <body>
 
     <header>
-        <nav class="navbar navbar-expand-lg bg-nav-mio">
-            <div class="container-fluid">
 
-                <!-- Logo -->
-                <a class="navbar-brand" href="../index.html">
-                    <img src="../assets/img/logo-geminis.png" alt="Logo de Mi Regalería" class="logo">
+        <!-- Barra informativa superior -->
+        <div class="barra-superior">
+
+            <div class="redes-sociales">
+
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
                 </a>
 
-                <!-- Botón hamburguesa -->
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="bi bi-tiktok"></i>
+                </a>
+
+            </div>
+
+            <div class="info-superior">
+
+                <span>
+                    <i class="bi bi-truck"></i>
+                    Envíos a todo el país
+                </span>
+
+                <span>
+                    <i class="bi bi-credit-card"></i>
+                    Pagá como prefieras
+                </span>
+
+                <span>
+                    <i class="bi bi-gift"></i>
+                    Regalos únicos y especiales
+                </span>
+
+            </div>
+
+        </div>
+
+        <!-- Encabezado principal -->
+        <div class="encabezado-principal">
+
+            <!-- Buscador -->
+            <div class="buscador">
+
+                <input type="search" placeholder="¿Qué estás buscando?" aria-label="Buscar productos">
+
+                <button type="button" aria-label="Buscar">
+                    <i class="bi bi-search"></i>
+                </button>
+
+            </div>
+
+            <!-- Logo -->
+            <a class="marca" href="../index.html">
+                <img src="../assets/img/logo-geminis.png" alt="Logo de Geminis Gifts" class="logo">
+            </a>
+
+            <!-- Accesos rápidos -->
+            <div class="accesos-rapidos">
+
+                <a href="./contacto.html">
+                    <i class="bi bi-chat-dots"></i>
+                    <span>Ayuda</span>
+                </a>
+
+                <a href="#">
+                    <i class="bi bi-person"></i>
+                    <span>Mi cuenta</span>
+                </a>
+
+                <a href="#">
+                    <i class="bi bi-cart3"></i>
+                    <span>Mi carrito</span>
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Navbar de Bootstrap -->
+        <nav class="navbar navbar-expand-lg bg-nav-mio">
+
+            <div class="container-fluid">
+
                 <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
                     aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú de navegación">
 
                     <span class="navbar-toggler-icon"></span>
+
                 </button>
 
-                <!-- Menú de navegación -->
                 <div class="collapse navbar-collapse" id="navbarNav">
 
-                    <ul class="navbar-nav ms-auto">
+                    <ul class="navbar-nav mx-auto">
 
                         <li class="nav-item">
                             <a class="nav-link" href="../index.html">Inicio</a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="nosotros.html">Nosotros</a>
+                            <a class="nav-link" href="./productos.html">Productos</a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="productos.html">Productos</a>
+                            <a class="nav-link" href="./contacto.html">Contacto</a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="faq.html">FAQ</a>
+                            <a class="nav-link active" aria-current="page" href="./faq.html">
+                                Preguntas frecuentes
+                            </a>
                         </li>
 
                         <li class="nav-item">
-                            <a class="nav-link" href="contacto.html">Contacto</a>
+                            <a class="nav-link" href="./nosotros.html">Referencias</a>
                         </li>
 
                     </ul>
 
                 </div>
+
             </div>
+
         </nav>
+
     </header>
-    <main>
 
-        <section>
+    <main class="pagina-faq">
+
+        <!-- Introducción -->
+        <section class="faq-introduccion">
+
             <h1>Preguntas frecuentes</h1>
-            <p>Resolvemos tus dudas principales para que tu experiencia de compra sea simple y confiable.</p>
+
+            <p>
+                Encontrá las respuestas a las dudas más comunes para que tu
+                experiencia de compra sea simple y confiable.
+            </p>
+
         </section>
 
-        <!-- Sección de preguntas estructurada semánticamente -->
-        <section class="faq-grid">
-            <article>
-                <h2>¿Cuáles son nuestros horarios?</h2>
-                <p>Atendemos en nuestro local de Río Cuarto de lunes a sábados de 9:00 a 13:00 y de 16:30 a 20:30 hs.
-                </p>
-            </article>
+        <!-- Acordeón de preguntas frecuentes -->
+        <section class="faq-preguntas" aria-label="Preguntas y respuestas">
 
-            <article>
-                <h2>¿Qué ofrecemos?</h2>
-                <p>Ofrecemos una amplia variedad de regalos, bazar, papelería y objetos de diseño para todo tipo de
-                    ocasión.</p>
-            </article>
+            <div class="accordion faq-acordeon" id="acordeonFaq">
 
-            <article>
-                <h2>¿Hacemos envíos a todo el país?</h2>
-                <p>¡Sí! Realizamos envíos a todo el país a través de correo privado y encomiendas directamente a tu
-                    domicilio o sucursal cercana.</p>
-            </article>
+                <!-- Pregunta 1 -->
+                <article class="accordion-item">
 
-            <article>
-                <h2>¿En dónde estamos ubicados?</h2>
-                <p>Nuestro local comercial se encuentra en la ciudad de Río Cuarto, Córdoba.</p>
-            </article>
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaUno" aria-expanded="true" aria-controls="respuestaUno">
+
+                            ¿Cuáles son nuestros horarios?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaUno" class="accordion-collapse collapse show" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            Atendemos de lunes a sábados de 9:00 a 13:00
+                            y de 16:30 a 20:30 hs.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Pregunta 2 -->
+                <article class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaDos" aria-expanded="false" aria-controls="respuestaDos">
+
+                            ¿Qué ofrecemos?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaDos" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            Ofrecemos tazas, medias, pijamas y ropa interior
+                            con diseños originales y estampados de tus personajes
+                            favoritos, ideales para regalar o darte un gusto.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Pregunta 3 -->
+                <article class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaTres" aria-expanded="false" aria-controls="respuestaTres">
+
+                            ¿Hacemos envíos a todo el país?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaTres" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            ¡Sí! Realizamos envíos a todo el país.
+                            Contactanos para consultar los costos y las
+                            opciones de envío disponibles.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Pregunta 4 -->
+                <article class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaCuatro" aria-expanded="false" aria-controls="respuestaCuatro">
+
+                            ¿En dónde estamos ubicados?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaCuatro" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            Estamos en la ciudad de Río Cuarto, Córdoba.
+                            Podés contactarnos para coordinar tu pedido.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Pregunta 5 -->
+                <article class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaCinco" aria-expanded="false" aria-controls="respuestaCinco">
+
+                            ¿Cómo puedo realizar un pedido?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaCinco" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            Explorá nuestro catálogo de productos y contactanos
+                            para consultar disponibilidad y coordinar tu compra.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Pregunta 6 -->
+                <article class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaSeis" aria-expanded="false" aria-controls="respuestaSeis">
+
+                            ¿Cuáles son los medios de pago?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaSeis" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            Contactanos para conocer los medios de pago
+                            disponibles y elegir el que más te convenga.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Pregunta 7 -->
+                <article class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaSiete" aria-expanded="false" aria-controls="respuestaSiete">
+
+                            ¿Cómo puedo consultar la disponibilidad de un producto?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaSiete" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            Escribinos desde nuestra sección de Contacto
+                            indicando el producto que te interesa.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+                <!-- Pregunta 8 -->
+                <article class="accordion-item">
+
+                    <h2 class="accordion-header">
+
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#respuestaOcho" aria-expanded="false" aria-controls="respuestaOcho">
+
+                            ¿Puedo comprar un producto para regalar?
+
+                        </button>
+
+                    </h2>
+
+                    <div id="respuestaOcho" class="accordion-collapse collapse" data-bs-parent="#acordeonFaq">
+
+                        <div class="accordion-body">
+
+                            ¡Por supuesto! Nuestros productos son ideales
+                            para sorprender a alguien especial en cualquier ocasión.
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+            </div>
+
         </section>
 
-        <!-- Imagen semántica requerida por la consigna -->
+        <!-- Atención al cliente -->
         <section class="faq-atencion">
-            <h2>Atención al cliente</h2>
+
             <figure>
-                <img src="../assets/img/Momento-en-mi-regaleria.png"
-                    alt="Empleada de Mi Regalería atendiendo a una clienta">
-                <figcaption> Brindamos atención personalizada para ayudarte
-                    a encontrar el regalo ideal.
+
+                <img src="../assets/img/faq-ayuda.png" alt="Preparación de un regalo con una taza y medias estampadas">
+
+                <figcaption>
+                    Te ayudamos a encontrar el regalo ideal.
                 </figcaption>
+
             </figure>
+
+            <div class="faq-ayuda">
+
+                <i class="bi bi-chat-dots"></i>
+
+                <h2>¿Todavía tenés dudas?</h2>
+
+                <p>Estamos para ayudarte.</p>
+
+                <a href="./contacto.html" class="btn btn-contacto">
+                    Contactanos
+                </a>
+
+            </div>
+
         </section>
 
     </main>
 
-
     <footer>
-        <p class="p-footer">&copy; 2026 Mi Regalería. Todos los derechos reservados.</p>
+
+        <p class="p-footer">&copy; 2026 Geminis Gifts. Todos los derechos reservados.</p>
+
         <p class="p-footer">Seguinos en nuestras redes:</p>
 
         <ul class="nav-ul">
+
             <li><a href="#">Instagram</a></li>
+
             <li><a href="#">Facebook</a></li>
+
         </ul>
 
     </footer>
@@ -123,6 +443,7 @@
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
         integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
         crossorigin="anonymous"></script>
+
 </body>
 
 </html>

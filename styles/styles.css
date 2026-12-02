@@ -787,87 +787,304 @@ footer {
     color: #333333;
 }
 
+/* ============================= */
+/* PÁGINA DE REFERENCIAS         */
+/* ============================= */
 
-/* ===== PÁGINA NOSOTROS ===== */
-
-.historia {
-    padding: 20px;
+.pagina-nosotros {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 30px 20px;
 }
 
-.historia h2 {
+/* Introducción */
+
+.nosotros-introduccion {
     text-align: center;
+}
+
+.nosotros-introduccion p {
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+/* Nuestra historia */
+
+.historia {
+    background-color: #F3EAF7;
+    padding: 25px;
+    border-radius: 10px;
 }
 
 .historia-grid {
     display: grid;
     grid-template-columns: 1fr;
-    gap: 30px;
     align-items: center;
+    gap: 30px;
 }
 
 .historia-texto {
     display: flex;
     flex-direction: column;
-    gap: 20px;
+    gap: 15px;
+}
+
+.historia-texto h2 {
+    color: #9063A6;
+    margin: 0;
+}
+
+.historia-texto p {
+    line-height: 1.7;
+    margin: 0;
+}
+
+.historia figure {
+    margin: 0;
 }
 
 .historia figure img {
+    display: block;
     width: 100%;
     max-width: 100%;
     height: auto;
+    border-radius: 8px;
 }
 
+.historia figcaption {
+    text-align: center;
+    color: #555555;
+    font-size: 0.85rem;
+    padding-top: 12px;
+}
 
-/* ===== PÁGINA FAQ ===== */
+/* Características del emprendimiento */
 
-.faq-grid {
+.nosotros-valores h2 {
+    text-align: center;
+    color: #9063A6;
+}
+
+.valores-grid {
     display: grid;
     grid-template-columns: 1fr;
     gap: 20px;
 }
 
-.faq-grid article {
-    border: 1px solid #9063A6;
-    padding: 30px;
-
+.valor {
     display: flex;
     flex-direction: column;
-    gap: 15px;
+    align-items: center;
+    gap: 12px;
+    text-align: center;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #B39AE6;
+    border-radius: 10px;
 }
 
-.faq-grid h2 {
-    font-size: 1.5rem;
-    margin-bottom: 0;
+.valor i {
+    font-size: 35px;
+    color: #9063A6;
 }
 
+.valor h3 {
+    color: #9063A6;
+    font-size: 1.1rem;
+    margin: 0;
+}
 
-/* ===== ATENCIÓN AL CLIENTE - FAQ ===== */
+.valor p {
+    font-size: 0.95rem;
+    margin: 0;
+}
 
-.faq-atencion {
+/* Invitación al catálogo */
+
+.nosotros-catalogo {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    padding: 20px;
+    text-align: center;
+    padding: 25px;
+    background-color: #F3EAF7;
+    border-radius: 10px;
 }
 
-.faq-atencion h2 {
+.nosotros-catalogo>i {
+    font-size: 40px;
+    color: #9063A6;
+}
+
+.catalogo-texto h2 {
+    color: #9063A6;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+}
+
+.catalogo-texto p {
+    margin: 0;
+}
+
+.nosotros-catalogo .btn-producto {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 12px 25px;
+}
+
+/* ============================= */
+/* PÁGINA DE PREGUNTAS FRECUENTES */
+/* ============================= */
+
+.pagina-faq {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 30px 20px;
+}
+
+/* Introducción */
+
+.faq-introduccion {
     text-align: center;
-    margin-bottom: 0;
+}
+
+.faq-introduccion p {
+    max-width: 700px;
+    margin: 15px auto;
+}
+
+/* Acordeón de Bootstrap */
+
+.faq-acordeon .accordion-item {
+    border-color: #B39AE6;
+}
+
+.faq-acordeon .accordion-header {
+    margin: 0;
+}
+
+.faq-acordeon .accordion-button {
+    background-color: #FFFFFF;
+    color: #333333;
+    font-size: 1rem;
+    font-weight: 500;
+    padding: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.faq-acordeon .accordion-button:not(.collapsed) {
+    background-color: #F3EAF7;
+    color: #9063A6;
+    box-shadow: none;
+}
+
+.faq-acordeon .accordion-button:hover {
+    background-color: #F3EAF7;
+    color: #9063A6;
+}
+
+.faq-acordeon .accordion-button:focus {
+    box-shadow: none;
+    outline: 2px solid #9063A6;
+    outline-offset: -2px;
+}
+
+.faq-acordeon .accordion-button:active {
+    background-color: #B39AE6;
+    color: #333333;
+}
+
+.faq-acordeon .accordion-body {
+    padding: 20px;
+    color: #333333;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+/* Atención al cliente */
+
+.faq-atencion {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: 25px;
+    padding: 25px;
+    background-color: #F3EAF7;
+    border-radius: 10px;
 }
 
 .faq-atencion figure {
     width: 100%;
-    max-width: 700px;
-    text-align: center;
+    margin: 0;
 }
 
 .faq-atencion figure img {
+    display: block;
     width: 100%;
     max-width: 100%;
     height: auto;
+    border-radius: 8px;
 }
 
+.faq-atencion figcaption {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #555555;
+    padding-top: 10px;
+}
+
+/* Sección de ayuda */
+
+.faq-ayuda {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.faq-ayuda i {
+    font-size: 35px;
+    color: #9063A6;
+}
+
+.faq-ayuda h2,
+.faq-ayuda p {
+    margin: 0;
+}
+
+/* Botón de contacto */
+
+.btn-contacto {
+    background-color: #B39AE6;
+    color: #333333;
+    border: 1px solid #B39AE6;
+    font-weight: 500;
+    padding: 10px 25px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-contacto:hover {
+    background-color: #9063A6;
+    color: #FFFFFF;
+    border-color: #9063A6;
+}
+
+.btn-contacto:focus-visible {
+    outline: 2px solid #9063A6;
+    outline-offset: 3px;
+}
+
+.btn-contacto:active {
+    background-color: #69447E;
+    color: #FFFFFF;
+    border-color: #69447E;
+}
 
 /* ============================= */
 /* PÁGINA DE CONTACTO            */
@@ -1162,19 +1379,39 @@ footer {
     }
 
 
-    /* Nosotros: texto e imagen en dos columnas */
+    /* Página de Referencias */
+
+    .historia {
+        padding: 35px;
+    }
 
     .historia-grid {
-        grid-template-columns: 1fr 1fr;
-    }
-
-
-    /* FAQ: dos columnas */
-
-    .faq-grid {
         grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
     }
 
+    .valores-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
+    .nosotros-catalogo {
+        flex-direction: row;
+        justify-content: space-between;
+        text-align: left;
+        padding: 30px;
+    }
+
+    .catalogo-texto {
+        flex: 1;
+    }
+
+    /* Preguntas frecuentes */
+
+    .faq-atencion {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 30px;
+        gap: 30px;
+    }
 
     /* Contacto */
 
