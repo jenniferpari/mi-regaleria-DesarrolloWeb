@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- BOOTSTRAP -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <!-- BOOTSTRAP ICONS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="./styles/styles.css">
+
+    <title>Geminis Gifts | Inicio</title>
+</head>
+
+<body>
+
+    <header>
+
+        <!-- Barra informativa superior -->
+        <div class="barra-superior">
+
+            <!-- Redes sociales -->
+            <div class="redes-sociales">
+                <a href="#" aria-label="Instagram">
+                    <i class="bi bi-instagram"></i>
+                </a>
+
+                <a href="#" aria-label="Facebook">
+                    <i class="bi bi-facebook"></i>
+                </a>
+
+                <a href="#" aria-label="TikTok">
+                    <i class="bi bi-tiktok"></i>
+                </a>
+            </div>
+
+            <!-- Información de la tienda -->
+            <div class="info-superior">
+                <span>
+                    <i class="bi bi-truck"></i>
+                    Envíos a todo el país
+                </span>
+
+                <span>
+                    <i class="bi bi-credit-card"></i>
+                    Pagá como prefieras
+                </span>
+
+                <span>
+                    <i class="bi bi-gift"></i>
+                    Regalos únicos y especiales
+                </span>
+            </div>
+
+        </div>
+
+        <!-- Encabezado principal -->
+        <div class="encabezado-principal">
+
+            <!-- Buscador -->
+            <div class="buscador">
+                <input type="search" placeholder="¿Qué estás buscando?" aria-label="Buscar productos">
+
+                <button type="button" aria-label="Buscar">
+                    <i class="bi bi-search"></i>
+                </button>
+            </div>
+
+            <!-- Logo -->
+            <a class="marca" href="./index.html">
+                <img src="./assets/img/logo-geminis.png" alt="Logo de Geminis Gifts" class="logo">
+            </a>
+
+            <!-- Accesos rápidos -->
+            <div class="accesos-rapidos">
+
+                <a href="./pages/contacto.html">
+                    <i class="bi bi-chat-dots"></i>
+                    <span>Ayuda</span>
+                </a>
+
+                <a href="#">
+                    <i class="bi bi-person"></i>
+                    <span>Mi cuenta</span>
+                </a>
+
+                <a href="#">
+                    <i class="bi bi-cart3"></i>
+                    <span>Mi carrito</span>
+                </a>
+
+            </div>
+
+        </div>
+
+        <!-- Navbar de Bootstrap -->
+        <nav class="navbar navbar-expand-lg bg-nav-mio">
+
+            <div class="container-fluid">
+
+                <!-- Botón hamburguesa -->
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+                    aria-controls="navbarNav" aria-expanded="false" aria-label="Abrir menú de navegación">
+
+                    <span class="navbar-toggler-icon"></span>
+
+                </button>
+
+                <!-- Menú de navegación -->
+                <div class="collapse navbar-collapse" id="navbarNav">
+
+                    <ul class="navbar-nav mx-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="./index.html">
+                                Inicio
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/productos.html">
+                                Productos
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/contacto.html">
+                                Contacto
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/faq.html">
+                                Preguntas frecuentes
+                            </a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="./pages/nosotros.html">
+                                Referencias
+                            </a>
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main class="inicio-grid">
+
+        <!-- Carrusel principal -->
+        <section class="banner-principal" aria-label="Promociones destacadas">
+
+            <div id="carouselPrincipal" class="carousel slide carrusel-principal" data-bs-ride="carousel">
+
+                <!-- Indicadores del carrusel -->
+                <div class="carousel-indicators">
+
+                    <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="0" class="active"
+                        aria-current="true" aria-label="Banner 1">
+                    </button>
+
+                    <button type="button" data-bs-target="#carouselPrincipal" data-bs-slide-to="1"
+                        aria-label="Banner 2">
+                    </button>
+
+                </div>
+
+                <div class="carousel-inner">
+
+                    <!-- Primer banner -->
+                    <div class="carousel-item active">
+
+                        <a href="./pages/productos.html">
+                            <img src="./assets/img/banner-detalles.png" class="d-block w-100"
+                                alt="Detalles que te representan. Ver productos">
+                        </a>
+
+                    </div>
+
+                    <!-- Segundo banner -->
+                    <div class="carousel-item">
+
+                        <a href="./pages/productos.html">
+                            <img src="./assets/img/banner-regalo-perfecto.png" class="d-block w-100"
+                                alt="Encontrá tu regalo perfecto en Geminis Gifts">
+                        </a>
+
+                    </div>
+
+                </div>
+
+                <!-- Botón anterior -->
+                <button class="carousel-control-prev" type="button" data-bs-target="#carouselPrincipal"
+                    data-bs-slide="prev">
+
+                    <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+
+                    <span class="visually-hidden">Anterior</span>
+
+                </button>
+
+                <!-- Botón siguiente -->
+                <button class="carousel-control-next" type="button" data-bs-target="#carouselPrincipal"
+                    data-bs-slide="next">
+
+                    <span class="carousel-control-next-icon" aria-hidden="true"></span>
+
+                    <span class="visually-hidden">Siguiente</span>
+
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Beneficios de compra -->
+        <section class="beneficios">
+
+            <h2 class="visually-hidden">Beneficios de compra</h2>
+
+            <ul class="beneficios-lista">
+
+                <li class="beneficio">
+                    <i class="bi bi-truck"></i>
+                    <h3>Envíos a todo el país</h3>
+                    <p>Recibí tu pedido en casa</p>
+                </li>
+
+                <li class="beneficio">
+                    <i class="bi bi-credit-card"></i>
+                    <h3>Medios de pago</h3>
+                    <p>Elegí cómo pagar</p>
+                </li>
+
+                <li class="beneficio">
+                    <i class="bi bi-gift"></i>
+                    <h3>Regalos especiales</h3>
+                    <p>Para cada ocasión</p>
+                </li>
+
+                <li class="beneficio">
+                    <i class="bi bi-chat-dots"></i>
+                    <h3>Atención personalizada</h3>
+                    <p>Estamos para ayudarte</p>
+                </li>
+
+            </ul>
+
+        </section>
+
+        <!-- Categorías de productos -->
+        <section class="categorias">
+
+            <h1>Encontrá tu próximo regalo</h1>
+
+            <div class="categorias-grid">
+
+                <article>
+                    <a href="./pages/productos.html" class="categoria">
+                        <figure>
+                            <img src="./assets/img/categoria-tazas.png" alt="Tazas estampadas">
+                            <figcaption>Tazas</figcaption>
+                        </figure>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="./pages/productos.html" class="categoria">
+                        <figure>
+                            <img src="./assets/img/categoria-medias.png" alt="Medias estampadas">
+                            <figcaption>Medias</figcaption>
+                        </figure>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="./pages/productos.html" class="categoria">
+                        <figure>
+                            <img src="./assets/img/categoria-pijamas.png" alt="Pijamas para adultos">
+                            <figcaption>Pijamas</figcaption>
+                        </figure>
+                    </a>
+                </article>
+
+                <article>
+                    <a href="./pages/productos.html" class="categoria">
+                        <figure>
+                            <img src="./assets/img/categoria-ropa-interior.png" alt="Ropa interior estampada">
+                            <figcaption>Ropa interior</figcaption>
+                        </figure>
+                    </a>
+                </article>
+
+            </div>
+
+        </section>
+    </main>
+
+    <footer>
+
+        <p class="p-footer">&copy; 2026 Geminis Gifts. Todos los derechos reservados.</p>
+
+        <p class="p-footer">Seguinos en nuestras redes:</p>
+
+        <ul class="nav-ul">
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Facebook</a></li>
+        </ul>
+
+    </footer>
+
+    <!-- BOOTSTRAP -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+</body>
+
+</html>
