@@ -1,0 +1,93 @@
+
+// ========================================
+// PREGUNTAS FRECUENTES - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== CONTENEDOR DE LA PÁGINA =====
+
+.pagina-faq {
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: $espacio-30 $espacio-20;
+}
+
+
+// ===== INTRODUCCIÓN =====
+
+.faq-introduccion {
+    text-align: center;
+
+    p {
+        @include texto-introduccion;
+    }
+}
+
+
+// ===== ATENCIÓN AL CLIENTE =====
+
+.faq-atencion {
+    display: grid;
+    grid-template-columns: 1fr;
+    align-items: center;
+    gap: $espacio-25;
+    padding: $espacio-25;
+    background-color: $color-fondo-claro;
+    border-radius: $radio-grande;
+
+    // Contenedor de la imagen
+
+    figure {
+        width: 100%;
+        margin: 0;
+
+        img {
+            @include imagen-adaptable;
+        }
+    }
+
+    // Descripción de la imagen
+
+    figcaption {
+        text-align: center;
+        font-size: 0.85rem;
+        color: $color-texto-secundario;
+        padding-top: $espacio-10;
+    }
+}
+
+
+// ===== SECCIÓN DE AYUDA =====
+
+.faq-ayuda {
+    @include flex-columna;
+    align-items: center;
+    gap: $espacio-15;
+    text-align: center;
+
+    i {
+        font-size: 35px;
+        color: $color-secundario;
+    }
+
+    h2,
+    p {
+        margin: 0;
+    }
+}
+
+
+// ===== FAQ EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .faq-atencion {
+        grid-template-columns: repeat(2, 1fr);
+        padding: $espacio-30;
+        gap: $espacio-30;
+    }
+}

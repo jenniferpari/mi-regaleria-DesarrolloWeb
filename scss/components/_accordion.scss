@@ -1,0 +1,75 @@
+
+// ========================================
+// ACORDEÓN DE BOOTSTRAP - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+
+
+// ===== ACORDEÓN DE PREGUNTAS FRECUENTES =====
+
+.faq-acordeon {
+
+    // Contenedor de cada pregunta
+
+    .accordion-item {
+        border-color: $color-primario;
+    }
+
+    // Encabezado de la pregunta
+
+    .accordion-header {
+        margin: 0;
+    }
+
+    // Botón de la pregunta
+
+    .accordion-button {
+        background-color: $color-blanco;
+        color: $color-texto;
+        font-size: 1rem;
+        font-weight: $peso-medio;
+        padding: $espacio-20;
+        transition: background-color $transicion,
+                    color $transicion;
+
+        // Cuando el acordeón está abierto
+
+        &:not(.collapsed) {
+            background-color: $color-fondo-claro;
+            color: $color-secundario;
+            box-shadow: none;
+        }
+
+        // Al pasar el mouse
+
+        &:hover {
+            background-color: $color-fondo-claro;
+            color: $color-secundario;
+        }
+
+        // Al recibir el foco
+
+        &:focus {
+            box-shadow: none;
+            outline: 2px solid $color-secundario;
+            outline-offset: -2px;
+        }
+
+        // Al presionar
+
+        &:active {
+            background-color: $color-primario;
+            color: $color-texto;
+        }
+    }
+
+    // Contenido de la respuesta
+
+    .accordion-body {
+        padding: $espacio-20;
+        color: $color-texto;
+        line-height: 1.6;
+        font-size: 0.95rem;
+    }
+}

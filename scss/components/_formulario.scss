@@ -1,0 +1,60 @@
+
+// ========================================
+// FORMULARIO DE CONTACTO - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== FORMULARIO =====
+
+.contacto-formulario {
+
+    form {
+        @include flex-columna;
+        gap: $espacio-20;
+    }
+}
+
+
+// ===== CAMPOS DEL FORMULARIO =====
+
+.campo-formulario {
+    @include flex-columna;
+    gap: $espacio-8;
+
+    // Etiquetas
+
+    label {
+        color: $color-texto;
+        font-weight: $peso-medio;
+    }
+
+    // Campos de entrada y área de texto
+
+    input,
+    textarea {
+        width: 100%;
+        padding: $espacio-12;
+        border: 1px solid $color-primario;
+        border-radius: $radio-pequeno;
+        background-color: $color-blanco;
+        font: inherit;
+        transition: background-color $transicion;
+
+        // Al seleccionar el campo
+
+        &:focus {
+            background-color: $color-fondo-claro;
+            outline: 2px solid $color-secundario;
+            outline-offset: 2px;
+        }
+    }
+
+    // Área de texto
+
+    textarea {
+        resize: vertical;
+    }
+}

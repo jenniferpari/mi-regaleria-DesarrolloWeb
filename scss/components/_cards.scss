@@ -1,0 +1,94 @@
+
+// ========================================
+// CARDS DE PRODUCTOS - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== TARJETAS DE PRODUCTOS =====
+
+.productos {
+
+    // Contenedor de la tarjeta
+
+    .card {
+        border: 1px solid $color-primario;
+        border-radius: $radio-grande;
+        background-color: $color-blanco;
+        overflow: hidden;
+        transition: border-color $transicion;
+
+        // Al pasar el mouse
+
+        &:hover {
+            border-color: $color-secundario;
+        }
+
+        // Contenedor de la imagen
+
+        figure {
+            margin-bottom: 0;
+        }
+
+        // Descripción debajo de la imagen
+
+        figcaption {
+            padding: $espacio-10;
+            text-align: center;
+            font-size: 0.85rem;
+            color: $color-texto-secundario;
+        }
+    }
+
+
+    // Imágenes de las tarjetas
+
+    .card-img-top {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+    }
+
+
+    // Cuerpo de las tarjetas
+
+    .card-body {
+        @include flex-columna;
+        gap: $espacio-12;
+        padding: $espacio-20;
+    }
+
+
+    // Títulos de las tarjetas
+
+    .card-title {
+        color: $color-texto;
+        font-size: 1.1rem;
+        font-weight: $peso-semibold;
+        margin: 0;
+    }
+
+
+    // Textos de las tarjetas
+
+    .card-text {
+        color: $color-texto;
+        font-size: 0.9rem;
+        margin: 0;
+    }
+
+
+    // Precio del producto
+
+    .precio {
+        color: $color-secundario;
+        font-size: 1.2rem;
+        font-weight: $peso-semibold;
+        margin-top: auto;
+        margin-bottom: 0;
+    }
+}

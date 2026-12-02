@@ -1,0 +1,255 @@
+
+// ========================================
+// HEADER - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== HEADER =====
+
+header {
+    grid-area: header;
+    background-color: $color-blanco;
+}
+
+
+// BARRA INFORMATIVA SUPERIOR 
+
+.barra-superior {
+    background-color: $color-primario;
+    padding: $espacio-10 $espacio-20;
+
+    @include flex-columna;
+    align-items: center;
+    gap: $espacio-10;
+
+    font-size: 0.85rem;
+}
+
+
+// REDES SOCIALES 
+
+.redes-sociales {
+    display: flex;
+    align-items: center;
+    gap: $espacio-15;
+
+    a {
+        color: $color-texto-oscuro;
+        text-decoration: none;
+        font-size: 1rem;
+        transition: color $transicion;
+
+        &:hover {
+            color: $color-blanco;
+        }
+
+        &:focus {
+            outline: 2px solid $color-secundario;
+            outline-offset: 3px;
+        }
+
+        &:active {
+            color: $color-activo;
+        }
+    }
+}
+
+
+// ===== INFORMACIoN SUPERIOR =====
+
+.info-superior {
+    @include flex-center;
+    flex-wrap: wrap;
+    gap: $espacio-15;
+
+    color: $color-texto-oscuro;
+
+    span {
+        display: flex;
+        align-items: center;
+        gap: $espacio-8;
+
+        // En celulares mostramos un solo mensaje
+        &:nth-child(2),
+        &:nth-child(3) {
+            display: none;
+        }
+    }
+}
+
+
+// ENCABEZADO PRINCIPAL 
+
+.encabezado-principal {
+    display: grid;
+    grid-template-columns: 1fr;
+
+    grid-template-areas:
+        "marca"
+        "buscador"
+        "accesos";
+
+    align-items: center;
+    justify-items: center;
+    gap: $espacio-20;
+
+    padding: $espacio-20;
+    max-width: 1500px;
+    margin: 0 auto;
+}
+
+
+// ===== LOGO =====
+
+.marca {
+    grid-area: marca;
+    text-align: center;
+
+    &:focus {
+        outline: 2px solid $color-secundario;
+        outline-offset: 3px;
+    }
+}
+
+.logo {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+
+// ===== BUSCADOR =====
+
+.buscador {
+    grid-area: buscador;
+
+    display: flex;
+    align-items: center;
+
+    width: 100%;
+    max-width: 300px;
+
+    border: 1px solid $color-borde-buscador;
+    border-radius: $radio-mediano;
+    padding: $espacio-8 $espacio-12;
+
+    background-color: $color-blanco;
+
+    input {
+        width: 100%;
+        min-width: 0;
+        border: none;
+        background-color: transparent;
+        font-size: 0.85rem;
+
+        &:focus {
+            outline: 2px solid $color-secundario;
+        }
+    }
+
+    button {
+        border: none;
+        background-color: transparent;
+        color: $color-texto-oscuro;
+        font-size: 1.2rem;
+        cursor: pointer;
+        transition: color $transicion;
+
+        &:hover {
+            color: $color-secundario;
+        }
+
+        &:focus {
+            outline: 2px solid $color-secundario;
+            outline-offset: 3px;
+        }
+
+        &:active {
+            color: $color-activo;
+        }
+    }
+}
+
+
+// ===== ACCESOS RÁPIDOS =====
+
+.accesos-rapidos {
+    grid-area: accesos;
+
+    @include flex-center;
+    gap: $espacio-20;
+
+    a {
+        @include flex-columna;
+        align-items: center;
+        gap: 4px;
+
+        color: $color-texto-oscuro;
+        text-decoration: none;
+        font-size: 0.75rem;
+        transition: color $transicion;
+
+        &:hover {
+            color: $color-secundario;
+        }
+
+        &:focus {
+            outline: 2px solid $color-secundario;
+            outline-offset: 3px;
+        }
+
+        &:active {
+            color: $color-activo;
+        }
+    }
+
+    i {
+        font-size: 1.5rem;
+    }
+}
+
+
+// ===== HEADER EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .barra-superior {
+        flex-direction: row;
+        justify-content: space-between;
+        padding: $espacio-12 $espacio-40;
+    }
+
+    .info-superior {
+        flex: 1;
+        justify-content: space-evenly;
+
+        span {
+            &:nth-child(2),
+            &:nth-child(3) {
+                display: flex;
+            }
+        }
+    }
+
+    .encabezado-principal {
+        grid-template-columns: 1fr 1fr 1fr;
+
+        grid-template-areas:
+            "buscador marca accesos";
+
+        padding: $espacio-5 $espacio-40;
+        gap: $espacio-30;
+    }
+
+    .buscador {
+        justify-self: start;
+    }
+
+    .accesos-rapidos {
+        justify-self: end;
+        gap: $espacio-25;
+    }
+}

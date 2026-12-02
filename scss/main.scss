@@ -1,0 +1,40 @@
+
+// ========================================
+// MAIN SCSS - GEMINIS GIFTS
+// ========================================
+
+
+// ===== UTILITIES =====
+
+@use "utilities/variables";
+@use "utilities/mixins";
+
+
+// ===== BASE =====
+
+@use "base/tipografia";
+@use "base/base";
+
+
+// ===== LAYOUT =====
+
+@use "layout/header";
+@use "layout/nav";
+@use "layout/footer";
+@use "layout/inicio";
+@use "layout/productos";
+@use "layout/nosotros";
+@use "layout/faq";
+@use "layout/contacto";
+
+
+// ===== COMPONENTS =====
+
+@use "components/buttons";
+@use "components/cards";
+@use "components/carousel";
+@use "components/beneficios";
+@use "components/categorias";
+@use "components/valores";
+@use "components/accordion";
+@use "components/formulario";

@@ -1,0 +1,121 @@
+
+// ========================================
+// CATEGORÍAS DE PRODUCTOS - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+
+// ===== CONTENEDOR DE CATEGORÍAS =====
+
+.categorias {
+    grid-area: categorias;
+    padding: $espacio-40 $espacio-20;
+    background-color: $color-blanco;
+    text-align: center;
+
+    h1 {
+        font-size: 24px;
+        font-weight: $peso-semibold;
+        color: $color-texto;
+        margin-bottom: $espacio-30;
+    }
+}
+
+
+// ===== GRID DE CATEGORÍAS =====
+
+.categorias-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: $espacio-25;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+
+// ===== CATEGORÍA INDIVIDUAL =====
+
+.categoria {
+    @include flex-columna;
+    align-items: center;
+    gap: $espacio-15;
+
+    text-decoration: none;
+    color: $color-texto;
+    transition: color $transicion;
+
+    // Contenedor de la imagen
+
+    figure {
+        width: 100%;
+        margin: 0;
+
+        @include flex-columna;
+        align-items: center;
+        gap: $espacio-15;
+    }
+
+    // Imagen circular
+
+    img {
+        width: 100%;
+        max-width: 220px;
+        aspect-ratio: 1 / 1;
+        object-fit: cover;
+        border-radius: $radio-circular;
+    }
+
+    // Nombre de la categoría
+
+    figcaption {
+        font-size: 16px;
+        font-weight: $peso-medio;
+        margin: 0;
+    }
+
+    // Al pasar el mouse
+
+    &:hover {
+        color: $color-secundario;
+    }
+
+    // Al recibir el foco
+
+    &:focus {
+        outline: 2px solid $color-secundario;
+        outline-offset: 4px;
+    }
+
+    // Al presionar
+
+    &:active {
+        color: $color-activo;
+    }
+}
+
+
+// ===== CATEGORÍAS EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    .categorias {
+        padding: 50px $espacio-40;
+
+        h1 {
+            font-size: 28px;
+        }
+    }
+
+    .categorias-grid {
+        grid-template-columns: repeat(4, 1fr);
+        gap: $espacio-35;
+    }
+
+    .categoria {
+        figcaption {
+            font-size: 18px;
+        }
+    }
+}

@@ -1,0 +1,62 @@
+
+// ========================================
+// CARRUSEL - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+
+
+// ===== CARRUSEL PRINCIPAL =====
+
+.carrusel-principal {
+    width: 100%;
+
+    // Imágenes del carrusel
+
+    .carousel-item img {
+        display: block;
+        width: 100%;
+        height: auto;
+    }
+
+    // Botones anterior y siguiente
+
+    .carousel-control-prev,
+    .carousel-control-next {
+        width: 7%;
+        transition: opacity $transicion;
+
+        &:hover {
+            opacity: 0.7;
+        }
+
+        &:focus-visible {
+            outline: 2px solid $color-secundario;
+            outline-offset: 2px;
+        }
+
+        &:active {
+            opacity: 0.5;
+        }
+    }
+
+    // Estilo de las flechas
+
+    .carousel-control-prev-icon,
+    .carousel-control-next-icon {
+        background-color: $color-secundario;
+        border-radius: $radio-pequeno;
+    }
+}
+
+
+// ===== INDICADORES DEL CARRUSEL =====
+
+.carousel-indicators {
+    [data-bs-target] {
+        width: $espacio-8;
+        height: $espacio-8;
+        border-radius: $radio-circular;
+        background-color: $color-blanco;
+    }
+}
