@@ -42,7 +42,9 @@ Preentrega 6 del curso de Desarrollo Web.
 
 ## Sitio web
 
-Publicación mediante GitHub Pages pendiente de activación.
+Proyecto publicado mediante GitHub Pages.
+
+(https://jenniferpari.github.io/mi-regaleria-DesarrolloWeb/)
 
 ## Autora
 
