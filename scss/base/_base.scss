@@ -1,0 +1,56 @@
+
+// ========================================
+// ESTILOS GENERALES - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+
+
+// ===== RESET DEL BOX MODEL =====
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+// ===== ESTILOS GENERALES =====
+
+body {
+    font-family: $fuente-principal;
+    background-color: $color-blanco;
+
+    display: grid;
+    grid-template-columns: 1fr;
+
+    grid-template-areas:
+        "header"
+        "main"
+        "footer";
+
+    grid-template-rows: auto 1fr auto;
+    min-height: 100vh;
+}
+
+
+// CONTENIDO PRINCIPAL 
+
+main {
+    grid-area: main;
+    padding: $espacio-20;
+}
+
+
+// SEPARACIÓN ENTRE SECCIONES 
+section {
+    margin-bottom: $espacio-30;
+}
+
+
+// IMÁGENES GENERALES
+
+figure img {
+    width: 100%;
+    max-width: 350px;
+}

@@ -1,0 +1,65 @@
+
+// ========================================
+// TIPOGRAFÍA - GEMINIS GIFTS
+// ========================================
+
+@use "../utilities/variables" as *;
+
+
+// ===== GOOGLE FONTS =====
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap');
+
+
+// ===== TÍTULO PRINCIPAL =====
+
+h1 {
+    color: $color-secundario;
+    font-size: 2rem;
+    font-weight: $peso-bold;
+    text-align: center;
+}
+
+
+// ===== TÍTULOS SECUNDARIOS =====
+
+h2 {
+    color: $color-secundario;
+    font-size: 1.5rem;
+    font-weight: $peso-semibold;
+    margin-bottom: $espacio-30;
+}
+
+
+// ===== TÍTULOS DE TERCER NIVEL =====
+
+h3 {
+    color: $color-secundario;
+    font-size: 1rem;
+    font-weight: $peso-semibold;
+}
+
+
+// ===== TEXTOS DE LA PÁGINA =====
+
+p {
+    color: $color-texto;
+}
+
+
+// ===== TIPOGRAFÍA EN ESCRITORIO =====
+
+@media (min-width: $breakpoint-escritorio) {
+
+    h1 {
+        font-size: 3.5rem;
+    }
+
+    h2 {
+        font-size: 2rem;
+    }
+
+    h3 {
+        font-size: 1.5rem;
+    }
+}

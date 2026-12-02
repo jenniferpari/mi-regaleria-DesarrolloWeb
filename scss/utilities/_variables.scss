@@ -1,0 +1,76 @@
+
+// ========================================
+// VARIABLES - GEMINIS GIFTS
+// ========================================
+
+
+// ===== PALETA DE COLORES =====
+
+// Colores de identidad visual
+$color-primario: #B39AE6;
+$color-secundario: #9063A6;
+$color-activo: #69447E;
+
+// Colores de fondo
+$color-blanco: #FFFFFF;
+$color-fondo-claro: #F3EAF7;
+
+// Colores de texto
+$color-texto: #333333;
+$color-texto-oscuro: #191919;
+$color-texto-secundario: #555555;
+$color-texto-suave: #777777;
+
+// Colores de bordes
+$color-borde-nav: #EEEEEE;
+$color-borde-buscador: #CCCCCC;
+$color-borde-suave: #E8E8E8;
+
+
+// ===== TIPOGRAFÍA =====
+
+$fuente-principal: "Montserrat", sans-serif;
+
+// Grosores de fuente
+$peso-medio: 500;
+$peso-semibold: 600;
+$peso-bold: 700;
+
+
+// ===== ESPACIADOS =====
+
+$espacio-5: 5px;
+$espacio-8: 8px;
+$espacio-10: 10px;
+$espacio-12: 12px;
+$espacio-15: 15px;
+$espacio-20: 20px;
+$espacio-25: 25px;
+$espacio-30: 30px;
+$espacio-35: 35px;
+$espacio-40: 40px;
+
+
+// ===== RADIOS DE BORDES =====
+
+$radio-pequeno: 5px;
+$radio-mediano: 8px;
+$radio-grande: 10px;
+$radio-circular: 50%;
+
+
+// ===== ANCHOS DE CONTENIDO =====
+
+$ancho-introduccion: 700px;
+$ancho-contenido: 1200px;
+
+
+// ===== TRANSICIONES =====
+
+$transicion: 0.3s ease;
+
+
+// ===== BREAKPOINTS =====
+
+$breakpoint-tablet: 768px;
+$breakpoint-escritorio: 1024px;

@@ -1,0 +1,64 @@
+
+// ========================================
+// MIXINS - GEMINIS GIFTS
+// ========================================
+
+@use "variables" as *;
+
+
+// ===== FLEXBOX =====
+
+// Centrado horizontal y vertical
+@mixin flex-center {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+// Distribución en columna
+@mixin flex-columna {
+    display: flex;
+    flex-direction: column;
+}
+
+
+// ===== IMÁGENES =====
+
+// Imágenes adaptables al contenedor
+@mixin imagen-adaptable {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    border-radius: $radio-mediano;
+}
+
+
+// ===== CONTENEDORES =====
+
+// Contenedor general de página
+@mixin contenedor-pagina {
+    width: 100%;
+    max-width: $ancho-contenido;
+    margin: 0 auto;
+    padding: $espacio-30 $espacio-20;
+}
+
+// Párrafos introductorios
+@mixin texto-introduccion {
+    max-width: $ancho-introduccion;
+    margin: $espacio-15 auto;
+}
+
+
+// ===== BOTONES =====
+
+// Propiedades comunes de los botones
+@mixin boton-base {
+    background-color: $color-primario;
+    color: $color-texto;
+    border: 1px solid $color-primario;
+    font-weight: $peso-medio;
+    transition: background-color $transicion,
+                color $transicion;
+}
