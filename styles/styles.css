@@ -1050,3 +1050,99 @@ footer {
 .campo-formulario textarea {
   resize: vertical;
 }
+
+.mascota-ayuda {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 10px;
+  padding: 15px;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 1000;
+  max-width: calc(100% - 40px);
+}
+.mascota-ayuda img {
+  width: 80px;
+  height: auto;
+  flex-shrink: 0;
+  animation: flotar-mascota 2s ease-in-out infinite;
+}
+
+.mascota-mensaje {
+  background-color: #FFFFFF;
+  border: 1px solid #B39AE6;
+  border-radius: 10px;
+  padding: 12px;
+  max-width: 190px;
+  text-align: center;
+  position: relative;
+}
+.mascota-mensaje p {
+  font-size: 0.85rem;
+  margin-bottom: 8px;
+}
+.mascota-mensaje p:first-child {
+  color: #9063A6;
+  font-weight: 600;
+}
+.mascota-mensaje a {
+  color: #69447E;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+.mascota-mensaje a:hover {
+  color: #9063A6;
+}
+.mascota-mensaje::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  right: -8px;
+  width: 14px;
+  height: 14px;
+  background-color: #FFFFFF;
+  border-top: 1px solid #B39AE6;
+  border-right: 1px solid #B39AE6;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+@media (min-width: 768px) {
+  .mascota-ayuda {
+    padding: 20px;
+  }
+  .mascota-ayuda img {
+    width: 100px;
+  }
+}
+@media (min-width: 1024px) {
+  .mascota-ayuda {
+    padding: 25px;
+  }
+  .mascota-ayuda img {
+    width: 130px;
+  }
+  .mascota-mensaje {
+    max-width: 220px;
+  }
+  .mascota-mensaje p,
+  .mascota-mensaje a {
+    font-size: 0.9rem;
+  }
+}
+@keyframes flotar-mascota {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-25px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mascota-ayuda img {
+    animation: none;
+  }
+}
