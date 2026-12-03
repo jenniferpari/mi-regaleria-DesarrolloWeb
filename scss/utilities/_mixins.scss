@@ -1,4 +1,3 @@
-
 // ========================================
 // MIXINS - GEMINIS GIFTS
 // ========================================
@@ -54,11 +53,16 @@
 // ===== BOTONES =====
 
 // Propiedades comunes de los botones
-@mixin boton-base {
+
+%boton-base {
     background-color: $color-primario;
     color: $color-texto;
     border: 1px solid $color-primario;
     font-weight: $peso-medio;
     transition: background-color $transicion,
-                color $transicion;
+        color $transicion;
+}
+
+@mixin animacion($nombre, $duracion) {
+    animation: $nombre $duracion ease-in-out;
 }
