@@ -18,6 +18,7 @@ El objetivo del proyecto es desarrollar un sitio web responsive, con una navegac
 - Bootstrap 5.
 - Bootstrap Icons.
 - Google Fonts.
+- Animate.css.
 - Git y GitHub.
 
 ## Secciones del sitio
@@ -31,13 +32,25 @@ El objetivo del proyecto es desarrollar un sitio web responsive, con una navegac
 ## Características
 
 - Diseño responsive con enfoque mobile first.
+- Adaptación a dispositivos móviles, tablets y computadoras.
 - Navegación mediante rutas relativas.
 - Uso de etiquetas semánticas.
 - Componentes de Bootstrap personalizados mediante SCSS.
 - Identidad visual basada en una paleta de colores lilas y blancos.
-- Uso de variables, mixins y nesting.
+- Uso de variables, mixins, nesting, operadores y extend.
 - Organización de estilos mediante partials.
+- Animaciones y transiciones CSS.
+- Animación de entrada mediante Animate.css.
+- Mascota flotante de atención al cliente.
 - Control de versiones mediante Git y GitHub.
+
+## Animaciones
+
+Las imágenes de las categorías realizan un pequeño salto al pasar el mouse sobre ellas.
+
+En la página de inicio se incorporó una mascota animada que permanece en la esquina inferior derecha al desplazarse por el sitio. Su animación de entrada se realiza mediante Animate.css y su movimiento continuo mediante keyframes.
+
+El enlace de consulta por WhatsApp se encuentra pendiente de configurar con el número definitivo.
 
 ## Organización de SCSS
 
@@ -63,7 +76,7 @@ Para compilar los estilos:
 
 ## Estado del proyecto
 
-Preentrega 7 del curso de Desarrollo Web.
+Preentrega 8 - Animaciones y full-responsive.
 
 ## Sitio web
 

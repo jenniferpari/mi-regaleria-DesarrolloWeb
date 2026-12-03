@@ -1,0 +1,131 @@
+@use "../utilities/variables" as *;
+
+.mascota-ayuda {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: $espacio-5;
+    padding: $espacio-5;
+    position: fixed;
+    bottom: $espacio-10;
+    right: $espacio-10;
+    z-index: 1000;
+    max-width: calc(100% - 20px);
+
+    img {
+        width: 60px;
+        height: auto;
+        flex-shrink: 0;
+        animation: flotar-mascota 2s ease-in-out infinite;
+    }
+}
+
+.mascota-mensaje {
+    background-color: $color-blanco;
+    border: 1px solid $color-primario;
+    border-radius: $radio-grande;
+    padding: $espacio-8;
+    max-width: 150px;
+    text-align: center;
+    position: relative;
+
+    p {
+        font-size: 0.85rem;
+        margin-bottom: $espacio-8;
+
+        &:first-child {
+            color: $color-secundario;
+            font-weight: $peso-semibold;
+        }
+    }
+
+    a {
+        color: $color-activo;
+        font-size: 0.85rem;
+        font-weight: $peso-semibold;
+        text-decoration: none;
+        transition: color $transicion;
+
+        &:hover {
+            color: $color-secundario;
+        }
+    }
+
+    &::after {
+        content: "";
+        position: absolute;
+        top: 50%;
+        right: -8px;
+        width: 14px;
+        height: 14px;
+        background-color: $color-blanco;
+        border-top: 1px solid $color-primario;
+        border-right: 1px solid $color-primario;
+        transform: translateY(-50%) rotate(45deg);
+    }
+}
+
+.mascota-ayuda ~ footer {
+    padding-bottom: 150px;
+}
+
+@media (min-width: $breakpoint-tablet) {
+    .mascota-ayuda {
+        padding: $espacio-20;
+        gap: $espacio-10;
+        bottom: $espacio-20;
+        right: $espacio-20;
+
+        img {
+            width: 100px;
+        }
+    }
+
+    .mascota-mensaje {
+        max-width: 190px;
+        padding: $espacio-12;
+    }
+
+    .mascota-ayuda ~ footer {
+        padding-bottom: 150px;
+    }
+}
+
+@media (min-width: $breakpoint-escritorio) {
+    .mascota-ayuda {
+        padding: $espacio-25;
+
+        img {
+            width: 130px;
+        }
+    }
+
+    .mascota-mensaje {
+        max-width: 220px;
+
+        p,
+        a {
+            font-size: 0.9rem;
+        }
+    }
+
+    .mascota-ayuda ~ footer {
+        padding-bottom: $espacio-20;
+    }
+}
+
+@keyframes flotar-mascota {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .mascota-ayuda img {
+        animation: none;
+    }
+}

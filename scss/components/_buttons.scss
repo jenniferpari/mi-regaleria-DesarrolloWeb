@@ -10,7 +10,7 @@
 // ===== BOTÓN DE PRODUCTOS =====
 
 .btn-producto {
-    @include boton-base;
+    @extend %boton-base;
 
     // Al pasar el mouse
     &:hover {
@@ -37,7 +37,7 @@
 // ===== BOTÓN DE CONTACTO =====
 
 .btn-contacto {
-    @include boton-base;
+    @extend %boton-base;
     padding: $espacio-10 $espacio-25;
 
     &:hover {
@@ -63,7 +63,7 @@
 
 .contacto-formulario {
     button {
-        @include boton-base;
+        @extend %boton-base;
 
         padding: $espacio-12;
         border-radius: $radio-pequeno;
