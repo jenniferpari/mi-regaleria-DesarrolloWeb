@@ -1055,16 +1055,16 @@ footer {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: 10px;
-  padding: 15px;
+  gap: 5px;
+  padding: 5px;
   position: fixed;
-  bottom: 20px;
-  right: 20px;
+  bottom: 10px;
+  right: 10px;
   z-index: 1000;
-  max-width: calc(100% - 40px);
+  max-width: calc(100% - 20px);
 }
 .mascota-ayuda img {
-  width: 80px;
+  width: 60px;
   height: auto;
   flex-shrink: 0;
   animation: flotar-mascota 2s ease-in-out infinite;
@@ -1074,8 +1074,8 @@ footer {
   background-color: #FFFFFF;
   border: 1px solid #B39AE6;
   border-radius: 10px;
-  padding: 12px;
-  max-width: 190px;
+  padding: 8px;
+  max-width: 150px;
   text-align: center;
   position: relative;
 }
@@ -1110,12 +1110,26 @@ footer {
   transform: translateY(-50%) rotate(45deg);
 }
 
+.mascota-ayuda ~ footer {
+  padding-bottom: 150px;
+}
+
 @media (min-width: 768px) {
   .mascota-ayuda {
     padding: 20px;
+    gap: 10px;
+    bottom: 20px;
+    right: 20px;
   }
   .mascota-ayuda img {
     width: 100px;
+  }
+  .mascota-mensaje {
+    max-width: 190px;
+    padding: 12px;
+  }
+  .mascota-ayuda ~ footer {
+    padding-bottom: 150px;
   }
 }
 @media (min-width: 1024px) {
@@ -1132,13 +1146,16 @@ footer {
   .mascota-mensaje a {
     font-size: 0.9rem;
   }
+  .mascota-ayuda ~ footer {
+    padding-bottom: 20px;
+  }
 }
 @keyframes flotar-mascota {
   0%, 100% {
     transform: translateY(0);
   }
   50% {
-    transform: translateY(-25px);
+    transform: translateY(-8px);
   }
 }
 @media (prefers-reduced-motion: reduce) {
