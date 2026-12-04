@@ -8,21 +8,21 @@
 }
 
 h1 {
-  color: #9063A6;
+  color: #79508F;
   font-size: 2rem;
   font-weight: 700;
   text-align: center;
 }
 
 h2 {
-  color: #9063A6;
+  color: #79508F;
   font-size: 1.5rem;
   font-weight: 600;
   margin-bottom: 30px;
 }
 
 h3 {
-  color: #9063A6;
+  color: #79508F;
   font-size: 1rem;
   font-weight: 600;
 }
@@ -102,7 +102,7 @@ header {
   color: #FFFFFF;
 }
 .redes-sociales a:focus {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 3px;
 }
 .redes-sociales a:active {
@@ -143,7 +143,7 @@ header {
   text-align: center;
 }
 .marca:focus {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 3px;
 }
 
@@ -159,7 +159,7 @@ header {
   align-items: center;
   width: 100%;
   max-width: 300px;
-  border: 1px solid #CCCCCC;
+  border: 1px solid #79508F;
   border-radius: 8px;
   padding: 8px 12px;
   background-color: #FFFFFF;
@@ -172,7 +172,7 @@ header {
   font-size: 0.85rem;
 }
 .buscador input:focus {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
 }
 .buscador button {
   border: none;
@@ -183,10 +183,10 @@ header {
   transition: color 0.3s ease;
 }
 .buscador button:hover {
-  color: #9063A6;
+  color: #79508F;
 }
 .buscador button:focus {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 3px;
 }
 .buscador button:active {
@@ -211,10 +211,10 @@ header {
   transition: color 0.3s ease;
 }
 .accesos-rapidos a:hover {
-  color: #9063A6;
+  color: #79508F;
 }
 .accesos-rapidos a:focus {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 3px;
 }
 .accesos-rapidos a:active {
@@ -264,30 +264,34 @@ header {
   transition: color 0.3s ease;
 }
 .navbar .nav-link:hover {
-  color: #9063A6;
+  color: #79508F;
 }
-.navbar .nav-link:focus {
-  outline: 2px solid #9063A6;
-  outline-offset: 3px;
+.navbar .nav-link:focus-visible {
+  outline: none;
+  text-decoration: underline;
+  text-decoration-color: #69447E;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
 }
 .navbar .nav-link.active {
-  color: #9063A6;
+  color: #79508F;
   font-weight: 600;
-  border-bottom: 2px solid #9063A6;
+  border-bottom: 2px solid #79508F;
 }
 .navbar .nav-link:active {
   color: #69447E;
 }
 
 .navbar-toggler {
-  border-color: #B39AE6;
+  border-color: #79508F;
   transition: background-color 0.3s ease;
 }
 .navbar-toggler:hover {
   background-color: #F3EAF7;
 }
 .navbar-toggler:focus-visible {
-  outline: 2px solid #9063A6;
+  outline: none;
+  box-shadow: 0 0 0 3px #69447E;
 }
 .navbar-toggler:active {
   background-color: #B39AE6;
@@ -324,19 +328,20 @@ footer {
   margin: 0;
 }
 .nav-ul li a {
-  color: #9063A6;
+  color: #333333;
   text-decoration: none;
   transition: color 0.3s ease;
 }
 .nav-ul li a:hover {
-  color: #FFFFFF;
+  color: #191919;
+  text-decoration: underline;
 }
 .nav-ul li a:focus {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #191919;
   outline-offset: 4px;
 }
 .nav-ul li a:active {
-  color: #FFFFFF;
+  color: #191919;
 }
 
 @media (min-width: 1024px) {
@@ -488,7 +493,7 @@ footer {
   gap: 15px;
 }
 .historia-texto h2 {
-  color: #9063A6;
+  color: #79508F;
   margin: 0;
 }
 .historia-texto p {
@@ -498,7 +503,7 @@ footer {
 
 .nosotros-valores h2 {
   text-align: center;
-  color: #9063A6;
+  color: #79508F;
 }
 
 .valores-grid {
@@ -519,11 +524,11 @@ footer {
 }
 .nosotros-catalogo > i {
   font-size: 40px;
-  color: #9063A6;
+  color: #79508F;
 }
 
 .catalogo-texto h2 {
-  color: #9063A6;
+  color: #79508F;
   font-size: 1.3rem;
   margin-bottom: 10px;
 }
@@ -609,7 +614,7 @@ footer {
 }
 .faq-ayuda i {
   font-size: 35px;
-  color: #9063A6;
+  color: #79508F;
 }
 .faq-ayuda h2,
 .faq-ayuda p {
@@ -687,7 +692,7 @@ footer {
 }
 
 .contacto-informacion h3 {
-  color: #9063A6;
+  color: #79508F;
   font-size: 1.1rem;
   margin-bottom: 20px;
 }
@@ -706,7 +711,7 @@ footer {
   color: #333333;
 }
 .contacto-informacion i {
-  color: #9063A6;
+  color: #79508F;
   font-size: 1.3rem;
 }
 
@@ -720,12 +725,12 @@ footer {
   }
 }
 .btn-producto:hover {
-  background-color: #9063A6;
+  background-color: #79508F;
   color: #FFFFFF;
-  border-color: #9063A6;
+  border-color: #79508F;
 }
 .btn-producto:focus-visible {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 3px;
 }
 .btn-producto:active {
@@ -738,12 +743,12 @@ footer {
   padding: 10px 25px;
 }
 .btn-contacto:hover {
-  background-color: #9063A6;
+  background-color: #79508F;
   color: #FFFFFF;
-  border-color: #9063A6;
+  border-color: #79508F;
 }
 .btn-contacto:focus-visible {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 3px;
 }
 .btn-contacto:active {
@@ -758,11 +763,11 @@ footer {
   cursor: pointer;
 }
 .contacto-formulario button:hover {
-  background-color: #9063A6;
+  background-color: #79508F;
   color: #FFFFFF;
 }
 .contacto-formulario button:focus-visible {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 3px;
 }
 .contacto-formulario button:active {
@@ -786,7 +791,7 @@ footer {
   transition: border-color 0.3s ease;
 }
 .productos .card:hover {
-  border-color: #9063A6;
+  border-color: #79508F;
 }
 .productos .card figure {
   margin-bottom: 0;
@@ -822,7 +827,7 @@ footer {
   margin: 0;
 }
 .productos .precio {
-  color: #9063A6;
+  color: #79508F;
   font-size: 1.2rem;
   font-weight: 600;
   margin-top: auto;
@@ -848,7 +853,7 @@ footer {
 }
 .carrusel-principal .carousel-control-prev:focus-visible,
 .carrusel-principal .carousel-control-next:focus-visible {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 2px;
 }
 .carrusel-principal .carousel-control-prev:active,
@@ -857,7 +862,7 @@ footer {
 }
 .carrusel-principal .carousel-control-prev-icon,
 .carrusel-principal .carousel-control-next-icon {
-  background-color: #9063A6;
+  background-color: #79508F;
   border-radius: 5px;
 }
 
@@ -893,7 +898,7 @@ footer {
 }
 .beneficio i {
   font-size: 32px;
-  color: #B39AE6;
+  color: #79508F;
 }
 .beneficio h3 {
   font-size: 15px;
@@ -902,7 +907,7 @@ footer {
 }
 .beneficio p {
   font-size: 13px;
-  color: #777777;
+  color: #666666;
   margin: 0;
 }
 
@@ -975,13 +980,13 @@ footer {
   margin: 0;
 }
 .categoria:hover {
-  color: #9063A6;
+  color: #79508F;
 }
 .categoria:hover img {
   animation: salto-categoria 0.5s ease-in-out;
 }
 .categoria:focus {
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 4px;
 }
 .categoria:active {
@@ -1030,10 +1035,10 @@ footer {
 }
 .valor i {
   font-size: 35px;
-  color: #9063A6;
+  color: #79508F;
 }
 .valor h3 {
-  color: #9063A6;
+  color: #79508F;
   font-size: 1.1rem;
   margin: 0;
 }
@@ -1058,16 +1063,16 @@ footer {
 }
 .faq-acordeon .accordion-button:not(.collapsed) {
   background-color: #F3EAF7;
-  color: #9063A6;
+  color: #79508F;
   box-shadow: none;
 }
 .faq-acordeon .accordion-button:hover {
   background-color: #F3EAF7;
-  color: #9063A6;
+  color: #79508F;
 }
 .faq-acordeon .accordion-button:focus {
   box-shadow: none;
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: -2px;
 }
 .faq-acordeon .accordion-button:active {
@@ -1100,7 +1105,7 @@ footer {
 .campo-formulario textarea {
   width: 100%;
   padding: 12px;
-  border: 1px solid #B39AE6;
+  border: 1px solid #79508F;
   border-radius: 5px;
   background-color: #FFFFFF;
   font: inherit;
@@ -1109,7 +1114,7 @@ footer {
 .campo-formulario input:focus,
 .campo-formulario textarea:focus {
   background-color: #F3EAF7;
-  outline: 2px solid #9063A6;
+  outline: 2px solid #79508F;
   outline-offset: 2px;
 }
 .campo-formulario textarea {
@@ -1149,7 +1154,7 @@ footer {
   margin-bottom: 8px;
 }
 .mascota-mensaje p:first-child {
-  color: #9063A6;
+  color: #79508F;
   font-weight: 600;
 }
 .mascota-mensaje a {
@@ -1160,7 +1165,7 @@ footer {
   transition: color 0.3s ease;
 }
 .mascota-mensaje a:hover {
-  color: #9063A6;
+  color: #79508F;
 }
 .mascota-mensaje::after {
   content: "";
