@@ -1,4 +1,3 @@
-
 // ========================================
 // PÁGINA DE REFERENCIAS - GEMINIS GIFTS
 // ========================================
@@ -13,11 +12,17 @@
     @include contenedor-pagina;
 }
 
-
 // ===== INTRODUCCIÓN =====
 
 .nosotros-introduccion {
     text-align: center;
+
+    h1 {
+        font-family: $fuente-decorativa;
+        font-style: italic;
+        font-weight: $peso-semibold;
+        color: $color-activo;
+    }
 
     p {
         @include texto-introduccion;
@@ -107,7 +112,7 @@
     background-color: $color-fondo-claro;
     border-radius: $radio-grande;
 
-    > i {
+    >i {
         font-size: 40px;
         color: $color-secundario;
     }

@@ -366,14 +366,39 @@ footer {
   margin: 0 auto;
   padding: 30px 20px;
 }
-.pagina-productos h1,
 .pagina-productos h2 {
-  text-align: center;
+  text-align: left;
 }
-.pagina-productos section > p {
-  text-align: center;
+
+.productos-introduccion {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+  padding: 20px 0;
+  border-bottom: 1px solid #E8E8E8;
+  text-align: left;
+}
+.productos-introduccion h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-weight: 600;
+  font-size: 36px;
+  color: #69447E;
+  margin: 0;
+}
+.productos-introduccion h1::after {
+  content: "";
+  display: block;
+  width: 50px;
+  height: 2px;
+  background-color: #B39AE6;
+  margin-top: 10px;
+}
+.productos-introduccion p {
+  color: #555555;
+  margin: 0;
   max-width: 700px;
-  margin: 15px auto;
 }
 
 .productos {
@@ -383,11 +408,26 @@ footer {
 }
 
 @media (min-width: 768px) {
+  .productos-introduccion {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+  }
+  .productos-introduccion h1 {
+    font-size: 40px;
+  }
+  .productos-introduccion p {
+    max-width: 45%;
+  }
   .productos {
     grid-template-columns: repeat(2, 1fr);
   }
 }
 @media (min-width: 1024px) {
+  .productos-introduccion h1 {
+    font-size: 48px;
+  }
   .productos {
     grid-template-columns: repeat(4, 1fr);
   }
@@ -401,6 +441,12 @@ footer {
 
 .nosotros-introduccion {
   text-align: center;
+}
+.nosotros-introduccion h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-weight: 600;
+  color: #69447E;
 }
 .nosotros-introduccion p {
   max-width: 700px;
@@ -516,6 +562,12 @@ footer {
 .faq-introduccion {
   text-align: center;
 }
+.faq-introduccion h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-weight: 600;
+  color: #69447E;
+}
 .faq-introduccion p {
   max-width: 700px;
   margin: 15px auto;
@@ -580,6 +632,12 @@ footer {
 
 .contacto-introduccion {
   text-align: center;
+}
+.contacto-introduccion h1 {
+  font-family: "Cormorant Garamond", serif;
+  font-style: italic;
+  font-weight: 600;
+  color: #69447E;
 }
 .contacto-introduccion p {
   max-width: 700px;
@@ -865,11 +923,18 @@ footer {
   background-color: #FFFFFF;
   text-align: center;
 }
-.categorias h1 {
-  font-size: 24px;
+.categorias h2 {
+  font-family: "Cormorant Garamond", serif;
+  font-size: 28px;
+  font-style: italic;
   font-weight: 600;
-  color: #333333;
-  margin-bottom: 30px;
+  color: #69447E;
+  margin-bottom: 10px;
+}
+.categorias .categorias-descripcion {
+  color: #555555;
+  max-width: 700px;
+  margin: 0 auto 30px;
 }
 
 .categorias-grid {
@@ -927,8 +992,8 @@ footer {
   .categorias {
     padding: 50px 40px;
   }
-  .categorias h1 {
-    font-size: 28px;
+  .categorias h2 {
+    font-size: 36px;
   }
   .categorias-grid {
     grid-template-columns: repeat(4, 1fr);
