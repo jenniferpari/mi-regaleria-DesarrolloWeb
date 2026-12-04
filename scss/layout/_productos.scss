@@ -1,11 +1,9 @@
-
 // ========================================
 // PÁGINA DE PRODUCTOS - GEMINIS GIFTS
 // ========================================
 
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
-
 
 // ===== CONTENEDOR DE LA PÁGINA =====
 
@@ -15,21 +13,46 @@
     margin: 0 auto;
     padding: $espacio-30 $espacio-20;
 
-    // Títulos de la página
-
-    h1,
     h2 {
-        text-align: center;
-    }
-
-    // Texto introductorio
-
-    section > p {
-        text-align: center;
-        @include texto-introduccion;
+        text-align: left;
     }
 }
 
+// ===== PRESENTACIÓN DEL CATÁLOGO =====
+
+.productos-introduccion {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: $espacio-15;
+    padding: $espacio-20 0;
+    border-bottom: 1px solid $color-borde-suave;
+    text-align: left;
+
+    h1 {
+        font-family: $fuente-decorativa;
+        font-style: italic;
+        font-weight: $peso-semibold;
+        font-size: 36px;
+        color: $color-activo;
+        margin: 0;
+
+        &::after {
+            content: "";
+            display: block;
+            width: 50px;
+            height: 2px;
+            background-color: $color-primario;
+            margin-top: $espacio-10;
+        }
+    }
+
+    p {
+        color: $color-texto-secundario;
+        margin: 0;
+        max-width: $ancho-introduccion;
+    }
+}
 
 // ===== GRID DE PRODUCTOS =====
 
@@ -39,20 +62,39 @@
     gap: $espacio-25;
 }
 
-
 // ===== PRODUCTOS EN TABLET =====
 
 @media (min-width: $breakpoint-tablet) {
+
+    .productos-introduccion {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        gap: $espacio-30;
+
+        h1 {
+            font-size: 40px;
+        }
+
+        p {
+            max-width: 45%;
+        }
+    }
 
     .productos {
         grid-template-columns: repeat(2, 1fr);
     }
 }
 
-
 // ===== PRODUCTOS EN ESCRITORIO =====
 
 @media (min-width: $breakpoint-escritorio) {
+
+    .productos-introduccion {
+        h1 {
+            font-size: 48px;
+        }
+    }
 
     .productos {
         grid-template-columns: repeat(4, 1fr);

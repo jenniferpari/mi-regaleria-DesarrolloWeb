@@ -5,7 +5,6 @@
 @use "../utilities/variables" as *;
 @use "../utilities/mixins" as *;
 
-
 // ===== CONTENEDOR DE CATEGORÍAS =====
 
 .categorias {
@@ -14,14 +13,21 @@
     background-color: $color-blanco;
     text-align: center;
 
-    h1 {
-        font-size: 24px;
+    h2 {
+        font-family: $fuente-decorativa;
+        font-size: $tamano-titulo-decorativo-mobile;
+        font-style: italic;
         font-weight: $peso-semibold;
-        color: $color-texto;
-        margin-bottom: $espacio-30;
+        color: $color-activo;
+        margin-bottom: $espacio-10;
+    }
+
+    .categorias-descripcion {
+        color: $color-texto-secundario;
+        max-width: $ancho-introduccion;
+        margin: 0 auto $espacio-30;
     }
 }
-
 
 // ===== GRID DE CATEGORÍAS =====
 
@@ -32,7 +38,6 @@
     max-width: 1100px;
     margin: 0 auto;
 }
-
 
 // ===== CATEGORÍA INDIVIDUAL =====
 
@@ -45,8 +50,6 @@
     color: $color-texto;
     transition: color $transicion;
 
-    // Contenedor de la imagen
-
     figure {
         width: 100%;
         margin: 0;
@@ -56,8 +59,6 @@
         gap: $espacio-15;
     }
 
-    // Imagen circular
-
     img {
         width: 100%;
         max-width: 220px;
@@ -66,15 +67,12 @@
         border-radius: $radio-circular;
     }
 
-    // Nombre de la categoría
-
     figcaption {
         font-size: 16px;
         font-weight: $peso-medio;
         margin: 0;
     }
 
-    // Al pasar el mouse  //Animacion
     &:hover {
         color: $color-secundario;
 
@@ -83,20 +81,15 @@
         }
     }
 
-    // Al recibir el foco
-
     &:focus {
         outline: 2px solid $color-secundario;
         outline-offset: 4px;
     }
 
-    // Al presionar
-
     &:active {
         color: $color-activo;
     }
 }
-
 
 // ===== CATEGORÍAS EN ESCRITORIO =====
 
@@ -105,8 +98,8 @@
     .categorias {
         padding: 50px $espacio-40;
 
-        h1 {
-            font-size: 28px;
+        h2 {
+            font-size: $tamano-titulo-decorativo-escritorio;
         }
     }
 
@@ -122,7 +115,7 @@
     }
 }
 
-//Animacion
+// ===== ANIMACIÓN =====
 
 @keyframes salto-categoria {
     0% {

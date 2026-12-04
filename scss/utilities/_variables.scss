@@ -1,4 +1,3 @@
-
 // ========================================
 // VARIABLES - GEMINIS GIFTS
 // ========================================
@@ -8,7 +7,7 @@
 
 // Colores de identidad visual
 $color-primario: #B39AE6;
-$color-secundario: #9063A6;
+$color-secundario: #79508F;
 $color-activo: #69447E;
 
 // Colores de fondo
@@ -19,17 +18,25 @@ $color-fondo-claro: #F3EAF7;
 $color-texto: #333333;
 $color-texto-oscuro: #191919;
 $color-texto-secundario: #555555;
-$color-texto-suave: #777777;
+$color-texto-suave: #666666;
 
 // Colores de bordes
 $color-borde-nav: #EEEEEE;
-$color-borde-buscador: #CCCCCC;
+$color-borde-buscador: $color-secundario;
 $color-borde-suave: #E8E8E8;
 
 
 // ===== TIPOGRAFÍA =====
 
 $fuente-principal: "Montserrat", sans-serif;
+$fuente-decorativa: "Cormorant Garamond", serif;
+$tamano-titulo-decorativo-mobile: 28px;
+$tamano-titulo-decorativo-escritorio: 36px;
+
+// ===== TAMAÑOS DE ICONOS =====
+
+$tamano-icono-catalogo: 40px;
+
 
 // Grosores de fuente
 $peso-medio: 500;
@@ -63,7 +70,7 @@ $radio-circular: 50%;
 
 $ancho-introduccion: 700px;
 $ancho-contenido: 1200px;
-
+$ancho-header: 1500px;
 
 // ===== TRANSICIONES =====
 

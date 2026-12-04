@@ -1,4 +1,3 @@
-
 // ========================================
 // NAVBAR - GEMINIS GIFTS
 // ========================================
@@ -30,10 +29,13 @@
             color: $color-secundario;
         }
 
-        // Al recibir el foco
-        &:focus {
-            outline: 2px solid $color-secundario;
-            outline-offset: 3px;
+        // Al navegar con el teclado
+        &:focus-visible {
+            outline: none;
+            text-decoration: underline;
+            text-decoration-color: $color-activo;
+            text-decoration-thickness: 2px;
+            text-underline-offset: 6px;
         }
 
         // Página actual
@@ -54,7 +56,7 @@
 // ===== BOTÓN HAMBURGUESA =====
 
 .navbar-toggler {
-    border-color: $color-primario;
+    border-color: $color-secundario;
     transition: background-color $transicion;
 
     &:hover {
@@ -62,7 +64,8 @@
     }
 
     &:focus-visible {
-        outline: 2px solid $color-secundario;
+        outline: none;
+        box-shadow: 0 0 0 3px $color-activo;
     }
 
     &:active {
